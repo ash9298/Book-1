@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Embedded Audio Player and PDF</title>
+<link rel="icon" href="../../img/favicon.png">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="description" content="" />
+<meta name="author" content="" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="stylesheet" href="../css/audioplayer.css" />
+</head>
+<body>
+<!-- Codrops top bar --> 
+
+<!--/ Codrops top bar -->
+
+<div id="wrapper">
+
+  <div class="container">  <audio preload="auto" controls>
+    <source src="../listening_audio/Listening Speaking Book 1/WG1_LSW_Ch10.mp3">
+   </audio>
+  <embed src="../listening_audio/Listening Speaking Book 1/WG1_LSW_Ch10.pdf" height="1000" width="800"></embed>
+  </div>
+</div>
+<script src="../js/jquery.min.js"></script> 
+<script src="../js/audioplayer.js"></script> 
+<script>	
+
+	
+$( function() {
+
+$( 'audio' ).audioPlayer();
+
+
+ } );</script>
+</body>
+</html>

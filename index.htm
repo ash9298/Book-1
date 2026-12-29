@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Book</title>
+<link rel="shortcut icon" type="image/x-icon" href="images/favicon.png">
+<link rel="stylesheet" href="res/animate.min.css" />
+	  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="Resources/css/bootstrap.min.css">
+  <script src="Resources/js/jquery.min.js"></script>
+  <script src="Resources/js/bootstrap.min.js"></script>
+<script>
+$(document).ready(function(){
+    $("#slidedown").click(function(){
+	$(".out").slideToggle();
+    $(".down").slideToggle();
+    });
+});
+</script>
+<style>
+body {
+	background: #fff url(body-bg.jpg);
+	font-family: Verdana, Geneva, sans-serif;    margin: 8px;
+}
+.down {
+	display: none
+}
+.down a {
+	padding: 13px 0px;
+	border-bottom: 2px dotted #8a8a8a;
+	display: block;
+	text-align: left;
+}
+.mybtn {
+	border: 2px solid #e2e2e2;
+	text-align: center;
+	width: 190px;
+	margin: 0 auto;
+	border-radius: 4px;
+}
+a {
+	color: #444;
+	text-decoration: none
+}
+p {
+	text-align: justify;
+	line-height: 20px;
+	color: #666;
+	font-size: 13px;
+}
+.mybtn a:hover {
+	background: #e8e8e8;
+	color: #444;
+}
+.social a img:hover {
+	opacity: .6
+}
+.book {
+	padding: 10px 15px;
+	width: 800px;
+	margin: 0 auto;
+	border: 1px solid gainsboro;
+	background: #fff;
+	box-shadow: 1px 1px 17px #333333;
+	-webkit-box-shadow: 1px 1px 17px #333333;
+	-moz-box-shadow: 1px 1px 17px #333333;
+	padding: 20px 35px 35px 35px;
+	margin: 0px auto 0px auto;
+}
+	.modal-content{background: #f4f4f4 url(../images/grid_DominikKiss_SubtlePatterns.jpg);}
+	.cd-dropdown ul li  {
+width: 100%;
+    background: #fff;
+    /* line-height: 30px; */
+    padding: 10px 5px 10px 50px;
+    display: block;
+    color: #bcbcbc;
+    margin: 5px 0px;
+    cursor: pointer;
+    font-weight: 700;
+    border: 1px solid gainsboro;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+    position: relative;
+	}
+	.cd-dropdown ul li:hover {
+    background: #fc756f;
+    color: #fff;
+}
+	.cd-dropdown ul li:hover span img {
+     animation-name: pulse_animation;
+    animation-duration: 5000ms;
+    transform-origin: 70% 70%;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes pulse_animation {
+	0% { transform: scale(1); }
+	30% { transform: scale(1); }
+	40% { transform: scale(1.08); }
+	50% { transform: scale(1); }
+	60% { transform: scale(1); }
+	70% { transform: scale(1.05); }
+	80% { transform: scale(1); }
+	100% { transform: scale(1); }
+}	.cd-dropdown ul li:hover a{
+
+    color: #fff;
+}
+	.cd-dropdown ul {
+		list-style-type: none;padding-left: 0px;
+	}
+	.cd-dropdown ul li img {  
+	    position: absolute;
+    font-size: 40px;
+    line-height: 20px;
+    width: 25px;
+    top: 3%;
+    left: 15px;
+    text-align: center;
+	}hr {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    border: 0;
+    border-top: 1px solid #9e9e9e;
+}
+	.cd-dropdown ul li span img { right: 10px;top: 20%;
+    left: auto;}
+	a:hover{
+	text-decoration:none}
+	 a:focus{outline: none;text-decoration: none}
+</style>
+</head>
+
+<body>
+<div align="center" class="book">
+  <table width="700" border="0">
+    <tr>
+      <td colspan="2" align="center"><img src="res/logo.png" width="270" style="margin-top:10px; margin-bottom:30px;" data-wow-delay="0.3s" class="wow fadeInUp"/></td>
+    </tr>
+    <tr>
+      <td colspan="2" data-wow-delay="0.5s" class="wow fadeInUp"><div class="out">
+          <p> <strong>Eupheus</strong> in Greek means<strong> Active seeking of Knowledge</strong>, a readiness of will, to learning. This is an outgoing personality coupled with a desire to learn, an excitement & interest in knowledge, understanding and wisdom.</p>
+          <p><strong>Our Vision</strong> is to offer pedagogically differentiated technology driven solutions that lead to critical thinking and achievement of higher learning outcomes by seamlessly integrating in-class and at home learning in the private school segment of the Pre-K to 12 market. This segment consists of 22000 private schools across India with a base of approximately 26 million students.</p>
+          <p><strong>Our Aim </strong>is to bridge the gap between what is taught in-class using Institutional textbook driven solutions and retail at-home learning providers by seamlessly integrating both. There is no single solution provider offering an end-to-end solution in the market today.</p>
+        </div>
+        <div style="margin-top:30px"></div>
+        <div class="down" style="margin-top:20px;    margin-bottom: 50px;" align="center">
+          <h2>Resources</h2>
+          <a href="Resources/Lesson Plan_Class 1.pdf" target="_blank"><img src="res/pdf1.jpg" width="30" style="vertical-align: middle;" /> <strong> Lesson Plans (PDFs)</strong></a> <a href="Resources/Anwer Key_Class 1.pdf" target="_blank"><img src="res/pdf1.jpg" width="30" style="vertical-align: middle;" /> <strong> Answer Key (PDFs)</strong></a> <a href="Resources/Worksheets_Class 1.pdf" target="_blank"><img src="res/pdf1.jpg" width="30" style="vertical-align: middle;" /><strong> Chapter-wise worksheets and their answer keys (PDFs)</strong></a> <a href="#" data-toggle="modal" data-target="#myModal1"><img src="res/pdf1.jpg" width="30" style="vertical-align: middle;" /><strong> Chapter-wise listening and speaking worksheets, listening text, and their<span style="margin-left: 34px;"> answer keys (PDFs)</span></strong></a> <a href="#"  data-toggle="modal" data-target="#myModal"><img src="res/pdf1.jpg" width="30" style="vertical-align: middle;" /><strong> Revision tests (PDFs)</strong></a></div></td>
+    </tr>
+    <tr>
+      <td width="194"><div data-wow-delay="0.7s" class="mybtn wow fadeInUp"><a href="Cover/index.html" style="display: block;"><img src="res/pdf.png" width="35	" style="vertical-align: middle;" /> <strong>Ebook</strong></a></div></td>
+      <td width="196"><div data-wow-delay="0.7s" class="mybtn wow fadeInUp"><a href="javascript:void(0);" style="display: block;" id="slidedown"><img src="res/resources.png" width="60" style="vertical-align: middle;" /> <strong>Resources</strong></a></div></td>
+    </tr>
+    <tr>
+      <td  colspan="2"><div align="center" style="margin-top:50px;" data-wow-delay="0.9s" class="social wow fadeInUp"> <a href="" target="_blank" >Company</a> <br/>
+          <br/>
+          <a href="" target="_blank"><img src="res/facebook.png" /></a>&nbsp; <a href="" target="_blank"><img src="res/twitter.png" /></a>&nbsp; <a href="" target="_blank"><img src="res/linkedin.png" /></a>&nbsp; </div></td>
+    </tr>
+  </table>
+</div>
+<!-- Modal -->
+<div id="myModal" class="modal fade" role="dialog">
+  <div class="modal-dialog"> 
+    
+    <!-- Modal content-->
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal"><img src="img/close.png" width="25"></button>
+        <h4 class="modal-title">Revision Tests (PDFs)</h4>
+      </div>
+      <div class="modal-body cd-dropdown ul">
+        
+		  <ul>
+	<li><a href="Resources/Revision Tests Book 1/Class 1 Revision Test 1.pdf" target="_blank"><img src="Resources/img/pdf.png" width="30" style="vertical-align: middle;"> Revision Test 1 <span><img src="Resources/img/view-details.png"></span></a></li>
+    <li><a href="Resources/Revision Tests Book 1/Class 1 Revision Test 2.pdf" target="_blank"><img src="Resources/img/pdf.png" width="30" style="vertical-align: middle;"> Revision Test 2 <span><img src="Resources/img/view-details.png"></span></a></li>
+	<li><a href="Resources/Revision Tests Book 1/Class 1 Revision Test 3.pdf" target="_blank"> <img src="Resources/img/pdf.png" width="30" style="vertical-align: middle;">Revision Test 3 <span><img src="Resources/img/view-details.png"></span></a></li>
+	<li><a href="Resources/Revision Tests Book 1/Class 1 Revision Tests Answer Key.pdf"  target="_blank"><img src="Resources/img/pdf.png" width="30" style="vertical-align: middle;"> Answer Key <span><img src="Resources/img/view-details.png"></span></a></li>
+		  </ul>
+      </div>
+      
+    </div>
+  </div>
+</div>
+	<div id="myModal1" class="modal fade" role="dialog">
+  <div class="modal-dialog" style="width: 800px"> 
+    
+    <!-- Modal content-->
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal"><img src="img/close.png" width="25"></button>
+		  <h4 class="modal-title">Chapter-wise <span >listening </span>and <span >speaking worksheets</span> (PDFs)</h4>
+      </div>
+      <div class="modal-body cd-dropdown ul">
+        <div class="row">
+		 <div class="col-md-6"> 
+		  <ul>
+	<li><a href="Resources/listening_audio/chapter_1.html" target="_blank"><img src="Resources/img/pdf.png" width="30" style="vertical-align: middle;"> Chapter 1 <span><img src="Resources/img/view-details.png"></span></a></li>
+    <li><a href="Resources/listening_audio/chapter_2.html" target="_blank"><img src="Resources/img/pdf.png" width="30" style="vertical-align: middle;"> Chapter 2 <span><img src="Resources/img/view-details.png"></span></a></li>
+	<li><a href="Resources/listening_audio/chapter_3.html" target="_blank"> <img src="Resources/img/pdf.png" width="30" style="vertical-align: middle;">Chapter 3 <span><img src="Resources/img/view-details.png"></span></a></li>
+	<li><a href="Resources/listening_audio/chapter_4.html"  target="_blank"><img src="Resources/img/pdf.png" width="30" style="vertical-align: middle;"> Chapter 4 <span><img src="Resources/img/view-details.png"></span></a></li>
+	
+			  
+	<li><a href="Resources/listening_audio/chapter_5.html" target="_blank"><img src="Resources/img/pdf.png" width="30" style="vertical-align: middle;"> Chapter 5 <span><img src="Resources/img/view-details.png"></span></a></li>
+    <li><a href="Resources/listening_audio/chapter_6.html" target="_blank"><img src="Resources/img/pdf.png" width="30" style="vertical-align: middle;"> Chapter 6 <span><img src="Resources/img/view-details.png"></span></a></li>
+	<li><a href="Resources/listening_audio/chapter_7.html" target="_blank"> <img src="Resources/img/pdf.png" width="30" style="vertical-align: middle;">Chapter 7 <span><img src="Resources/img/view-details.png"></span></a></li>
+	
+	
+			 </ul></div>
+		  <div class="col-md-6"> <ul>
+			<li><a href="Resources/listening_audio/chapter_8.html"  target="_blank"><img src="Resources/img/pdf.png" width="30" style="vertical-align: middle;"> Chapter 8 <span><img src="Resources/img/view-details.png"></span></a></li>
+			  <li><a href="Resources/listening_audio/chapter_9.html"  target="_blank"><img src="Resources/img/pdf.png" width="30" style="vertical-align: middle;"> Chapter 9 <span><img src="Resources/img/view-details.png"></span></a></li>
+<li><a href="Resources/listening_audio/chapter_10.html" target="_blank"><img src="Resources/img/pdf.png" width="30" style="vertical-align: middle;"> Chapter 10 <span><img src="Resources/img/view-details.png"></span></a></li>
+    <li><a href="Resources/listening_audio/chapter_11.html" target="_blank"><img src="Resources/img/pdf.png" width="30" style="vertical-align: middle;"> Chapter 11 <span><img src="Resources/img/view-details.png"></span></a></li> 
+	<li><a href="Resources/listening_audio/chapter_12.html" target="_blank"> <img src="Resources/img/pdf.png" width="30" style="vertical-align: middle;">Chapter 12 <span><img src="Resources/img/view-details.png"></span></a></li>
+	<li><a href="Resources/listening_audio/chapter_13.html"  target="_blank"><img src="Resources/img/pdf.png" width="30" style="vertical-align: middle;"> Chapter 13 <span><img src="Resources/img/view-details.png"></span></a></li>
+	
+		
+			 </ul>
+			
+			
+			</div>
+			
+		 <div class="col-md-12"> <hr/> <h4 class="modal-title"><span >Listening Text  </span>and <span >Answer Key</span> (PDFs)</h4><hr/></div>
+			<div class="col-md-6"> 
+		  <ul>
+	<li><a href="Resources/listening_audio/Listening Speaking Book 1/WG1_Listening Text.pdf" target="_blank"><img src="Resources/img/pdf.png" width="30" style="vertical-align: middle;"> Listening Text <span><img src="Resources/img/view-details.png"></span></a></li>
+				</ul>
+			</div>
+			<div class="col-md-6"> 
+		  <ul>
+	<li><a href="Resources/listening_audio/Listening Speaking Book 1/WG1_LS_Answer Key.pdf" target="_blank"><img src="Resources/img/pdf.png" width="30" style="vertical-align: middle;"> Answer Key <span><img src="Resources/img/view-details.png"></span></a></li>
+				</ul>
+			</div>
+		  </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+<script src="res/wow.min.js"></script> 
+<script>
+     new WOW().init();
+    </script>
+</body>
+</html>

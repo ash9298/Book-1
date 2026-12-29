@@ -1,0 +1,921 @@
+﻿<!doctype html>
+<!--[if lt IE 8 ]><html lang="en" class="no-js ie ie7"><![endif]-->
+<!--[if IE 8 ]><html lang="en" class="no-js ie"><![endif]-->
+<!--[if (gt IE 8)|!(IE)]><!-->
+<html lang="en" class="no-js" id="pt">
+<!--<![endif]-->
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<title>Chapter 12 | Welcome to Eupheus Learning</title>
+<meta name="description" content="">
+<meta name="author" content="">
+
+<!-- Global stylesheets -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="../css/reset.css" rel="stylesheet" type="text/css">
+<link href="../css/common.css" rel="stylesheet" type="text/css">
+<link href="../css/standard.css" rel="stylesheet" type="text/css">
+<link href="../css/block-lists.css" rel="stylesheet" type="text/css">
+<!-- Comment/uncomment one of these files to toggle between fixed and fluid layout -->
+<!--<link href="css/960.gs.css" rel="stylesheet" type="text/css">-->
+<link href="../css/960.gs.fluid.css" rel="stylesheet" type="text/css">
+<link href="../css/main-slider.css" rel="stylesheet" type="text/css">
+<link href="../css/bookblock.css" rel="stylesheet" type="text/css">
+<link href="../css/demo_bookblock.css" rel="stylesheet" type="text/css">
+<link rel="shortcut icon" type="image/x-icon" href="../images/favicon.png">
+	<link href="13.Chapter_12-web-resources/css/idGeneratedStyles.css" rel="stylesheet" type="text/css" />
+		<script src="13.Chapter_12-web-resources/script/FontData.js" type="text/javascript"></script>
+		<script>function onDOMContentLoaded() { window.top.onFrameDOMLoaded(); } document.addEventListener("DOMContentLoaded", onDOMContentLoaded, false);</script>
+<script src="../js/jquery-1.12.1.min.js"></script>
+<script src="../js/jquery-ui.js" type="text/javascript"></script>
+    <script src="../js/CustomFunction.js" type="text/javascript"></script>
+<script src="../js/jquery.easing.1.3.js" type="text/javascript"></script>
+
+
+<style>
+     .wrongans{
+            color: red !important;
+        }
+        .rightans {
+            color: #009c4c !important;
+        }
+
+span.CharOverride-3 {
+	-webkit-text-stroke-width: 0px;
+}
+span.CharOverride-2 {
+	-webkit-text-stroke-width: 0px;
+}
+</style>
+    <script>
+        IDandValue1 = [{ ID: "excb1", Value: "in" }, { ID: "excb2", Value: "on" }, { ID: "excb3", Value: "on" }, { ID: "excb4", Value: "under" }];
+        function ShowAnswer1() {
+            ShowAnswerInputFieldFunc(IDandValue1, 'valAns1');
+
+        }
+        function Validate1() {
+            ValidateInputFieldFunc(IDandValue1, 'valAns1');
+
+        }
+        function Refresh1() {
+            RefresInputFieldFunc(IDandValue1, 'valAns1');
+        }
+
+        IDandValue2 = [{ ID: "excb5", Value: "under" }, { ID: "excb6", Value: "in" }, { ID: "excb7", Value: "on" }, { ID: "excb8", Value: "in" }, { ID: "excb9", Value: "under" }, { ID: "excb10", Value: "on" }];
+        function ShowAnswer2() {
+            ShowAnswerInputFieldFunc(IDandValue2, 'valAns2');
+
+        }
+        function Validate2() {
+            ValidateInputFieldCaseSensitiveFunc(IDandValue2, 'valAns2');
+
+        }
+        function Refresh2() {
+            RefresInputFieldFunc(IDandValue2, 'valAns2');
+        }
+
+        IDandValue3 = [{ ID: "input4_1", Value: "under" }, { ID: "input4_2", Value: "on" }, { ID: "input4_3", Value: "in" }];
+        function ShowAnswer3() {
+            ShowAnswerInputFieldFunc(IDandValue3, 'valAns3');
+
+        }
+        function Validate3() {
+            ValidateInputFieldCaseSensitiveFunc(IDandValue3, 'valAns3');
+
+        }
+        function Refresh3() {
+            RefresInputFieldFunc(IDandValue3, 'valAns3');
+        }
+
+        IDandValue4 = [{ ID: "ing1", Value: "It is on the sofa" }, { ID: "ing2", Value: "It is in the tree" }, { ID: "ing3", Value: "They are in the boat" }, { ID: "ing4", Value: "It is under the umbrella" }];
+        function ShowAnswer4() {
+            ShowAnswerInputFieldFunc(IDandValue4, 'valAns4');
+
+        }
+        function Validate4() {
+            ValidateInputFieldCaseSensitiveFunc(IDandValue4, 'valAns4');
+
+        }
+        function Refresh4() {
+            RefresInputFieldFunc(IDandValue4, 'valAns4');
+        }
+    </script>
+</head>
+
+<body>
+<div id="et">
+  <div id="upper">
+    <header>
+      <div class="container_12">
+        <div class="">
+          <div class="server-info"> <img src="../images/logo.png" class="logo"/> </div>
+          <nav id="main-nav" class="container_10">
+            <ul>
+              <li class="home current"> <a href="#" title="WOW">Grammar Book </a> </li>
+              <li class="write"> <a href="javascript:void(0)" class="this" onClick="highlightStart()" title="Highlight Text">Highlighter</a> </li>
+              <li class="users"> <a href="#" title="Zoom" id="zoom">Zoom</a>
+                <div class="zoomdiv">
+                  <div class="block-border">
+                    <div class="block-content" style="padding-top: 2px;"> <a id="closezoom" class="float-right" style="margin-top: -9px;margin-right: 3px;"><img src="../images/icons/fugue/cross-circle.png"></a>
+                      <div class=""><a id="zoom-in"><img src="../images/icons/zoomplus.png"></a><a id="zoom-out"><img src="../images/icons/zoomminus.png"></a></div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li class="stats"><a href="javascript:void(0)" onClick="ChangePageViewMode()" title="Page View">Page View</a></li>
+              <li class="print"><a href="#" title="Print" id="btnPrint" onClick="printDiv();">Print</a></li>
+              <li class="backup"><a href="#" title="Help" onClick="openModal(); return false;">Help</a></li>
+              <li class="fullscreen"><a href="#" class="requestfullscreen" title="Full Screen">Full Screen</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+    
+    <!-- Header --> 
+    
+    <!-- End server status --> 
+    <!-- Main nav --> 
+    
+  </div>
+  <!-- End main nav -->
+  <div class="clear"></div>
+  <!-- Sub nav -->
+  <div id="sub-nav">
+    <div class="container_12">
+      <div class="">
+        <div class="grid_6">
+          <ul id="breadcrumb">
+            <li><a href="#">Grammar</a></li>
+            <li><a href="#">Book 1</a></li>
+          </ul>
+        </div>
+        <div class="grid_6">
+          <ul id="status-infos">
+            <li> <a href="#" class="button"><strong>Chapters</strong></a>
+              <div id="messages-list" class="result-block"> <span class="arrow"><span></span></span>
+                <ul class="small-files-list icon-mail">
+                  <li> <a href="../Chapter_1/index.html"> <strong>Chapter </strong> 1<br>
+                    <small>Naming Words</small> </a> </li>
+                  <li> <a href="../Chapter_2/index.html"> <strong>Chapter </strong> 2<br>
+                    <small> One and More than One</small> </a> </li>
+                  <li> <a href="../Chapter_3/index.html"> <strong>Chapter </strong> 3<br>
+                    <small> He, She </small> </a> </li>
+                  <li> <a href="../Chapter_4/index.html"> <strong>Chapter </strong> 4<br>
+                    <small> Describing Words</small> </a> </li>
+                  <li> <a href="../Chapter_5/index.html"> <strong>Chapter </strong> 5<br>
+                    <small> A, An </small> </a> </li>
+                  <li> <a href="../Chapter_6/index.html"> <strong>Chapter </strong> 6<br>
+                    <small> This, These, That, Those </small> </a> </li>
+                  <li> <a href="../Chapter_7/index.html"> <strong>Chapter </strong> 7<br>
+                    <small> I, You, He, She, It </small> </a> </li>
+                  <li> <a href="../Chapter_8/index.html"> <strong>Chapter </strong> 8<br>
+                    <small> Doing Words </small> </a> </li>
+                  <li> <a href="../Chapter_9/index.html"> <strong>Chapter </strong> 9<br>
+                    <small> Is, Are, Am, Am + ing </small> </a> </li>
+                  <li> <a href="../Chapter_10/index.html"> <strong>Chapter </strong> 10<br>
+                    <small> Has, Have </small> </a> </li>
+                  <li> <a href="../Chapter_11/index.html"> <strong>Chapter </strong> 11<br>
+                    <small>Joining Words </small> </a> </li>
+                  <li> <a href="../Chapter_12/index.html"> <strong>Chapter </strong> 12<br>
+                    <small> In, On, Under </small> </a> </li>
+                  <li> <a href="../Chapter_13/index.html"> <strong>Chapter </strong> 13<br>
+                    <small> Sentences </small> </a> </li>
+                  <li> <a href="../Chapter_14/index.html"> <strong>Chapter </strong> 14<br>
+                    <small> Vocabulary </small> </a> </li>
+                  <li> <a href="../Chapter_15/index.html"> <strong>Chapter </strong> 15<br>
+                    <small> Comprehension </small> </a> </li>
+                  <li> <a href="../Chapter_16/index.html"> <strong>Chapter </strong> 16<br>
+                    <small> Composition </small> </a> </li>
+                </ul>
+                <p id="messages-info" class="result-info"><a href="../Chapter_1/index.html#page0">Go to Table of Contents &raquo;</a></p>
+              </div>
+            </li>
+            <li>
+              <form id="search-form" name="search-form">
+                <input type="text" name="s" id="SearchText" value="" title="" autocomplete="off">
+                <input type="text" name="s" id="SearchCount" class="button" value="" autocomplete="off" disabled>
+                <div class="tooltip" id="tooltip"> <span class="tooltiptext"> Not found!</span> </div>
+                <input type="submit" onClick="SearchTextFunc()" title="Search" class="nav-button" value="Search" id=searchtextbtn/>
+              </form>
+            </li>
+            <li class="panel"><a href="#" class="button"></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div id="header-shadow"></div>
+<!-- End header --> 
+<!-- Always visible control bar --> 
+
+<!-- End control bar --> 
+<!-- Content -->
+<div class="fullscreen1">
+  <article class="container_12" id="book">
+    <div class="grid_10">
+      <div class="block-border" id="blockborder">
+        <div class="block-content">
+          <div class="flibook_own_wrapper">
+            <div class="fullscreenicon"><a href="#" class="requestfullscreen1" title="Full Screen"><img src="../images/fullscreen.png" style="display: none"></a><a href="#" title="Exit Full Screen" class="exitfullscreen" style=""><img src="../images/icons/fullscreen.png" /></a> </div>
+            <!--Book Pages Start -->
+            
+            <div class="book-wrapper">
+              <div class="bb-custom-wrapper scene">
+                <div id="bb-bookblock" name="bb-bookblock" class="bb-bookblock book" onClick="clickonCantainer(event)" onMouseUp="mouseupContainer(event)" onMouseDown="mousedownOnContainer(event)" onMouseMove="mousemoveOnContainer(event)"> 
+                  
+                  <!--Book Pages 1, 2 Start -->
+                  <div class="bb-item page" id="page0">
+                    <div class="bb-custom-side front first" onmouseenter="SetMarkedPageOne()">
+                      <div style="position:absolute;overflow:hidden;left:0px;top:0px;-webkit-transform:translate(0.00px,0.00px);-ms-transform:translate(0.00px,0.00px);transform:translate(0.00px,0.00px);width:612.00px;height:792.00px">	<img xmlns="http://www.w3.org/1999/xhtml" src="../img/animation.png" class="vdo_icon" alt="" id="myBtn1">
+			<div id="_idContainer001">
+				<div class="_idGenObjectAttribute-3">
+					<div id="_idContainer000" class="_idGenObjectStyle-Disabled">
+						<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/1.png" alt="">
+					</div>
+				</div>
+			</div>
+			<div id="_idContainer002">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/TGS_Masthead_shutterstock_108576404_.png" alt="">
+			</div>
+			<div id="_idContainer003" class="Object-Style-2 _idGenObjectStyle-Disabled">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAYAAABqCAYAAACf+iBpAAAACXBIWXMAABcRAAAXEQHKJvM/AAAAL0lEQVRIS2Ood5L5jw0zjEqMSoxKjEqMSoxKjEqMSoxKjErgkNgAxAegGMRuAGEAXtics6j4B/oAAAAASUVORK5CYII=" alt="">
+			</div>
+			<div id="_idContainer004" class="_idGenObjectStyle-Disabled">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAeCAYAAABe3VzdAAAACXBIWXMAABcRAAAXEQHKJvM/AAAAeElEQVRYR+3QQQ2AMAyF4UqYJhRMAhZwRFCCBCRMwhyU9sCFS5e8hI7kHb7ba/KnoqqybEc1zegkulm97YmLDrJUD5zpc29NBkapGIhiIIqBKAaiGIhiIIqBKAaiGIhiIIqBqF8E9miUyQP3aJTo9MBiroHx17yp3Glp5aidqGoPAAAAAElFTkSuQmCC" alt="">
+			</div>
+			<div id="_idContainer005" class="Basic-Text-Frame">
+				<div style="width:384.59px;height:181.52px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,4.27px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,4.27px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Folio ParaOverride-1"><span id="_idTextSpan000" class="CharOverride-1" style="position:absolute;top:-19.65px;left:100.16px;letter-spacing:0.8px;">54</span></p>
+				</div>
+			</div>
+			<div id="_idContainer006">
+			
+				<div style="width:4713.73px;height:1930.18px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(4.84px,37.36px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(4.84px,37.36px) rotate(0deg) scale(0.05);">
+					<p class="Basic-Paragraph ParaOverride-1"><span id="_idTextSpan001" class="CharOverride-2" style="position:absolute;top:-25.56px;left:1917.87px;">12</span></p>
+					<p class="Basic-Paragraph ParaOverride-1"><span id="_idTextSpan002" class="CharOverride-3" style="position:absolute;top:918.97px;left:1404.32px;letter-spacing:-2.8px;">In, </span><span id="_idTextSpan003" class="CharOverride-3" style="position:absolute;top:918.97px;left:2368.63px;">On, </span><span id="_idTextSpan004" class="CharOverride-3" style="position:absolute;top:1498.97px;left:1498.4px;letter-spacing:-4.67px;">Under </span></p>
+				</div>
+			</div>
+			<div id="_idContainer007" class="Basic-Text-Frame">
+				<div style="width:6320px;height:219px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,28px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,28px) rotate(0deg) scale(0.05);">
+					<p class="EGS-A-subhead ParaOverride-1"><span id="_idTextSpan005" class="CharOverride-4" style="position:absolute;top:-36.15px;left:0px;letter-spacing:-0.6px;">Look </span><span id="_idTextSpan006" class="CharOverride-4" style="position:absolute;top:-36.15px;left:739.19px;">at </span><span id="_idTextSpan007" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1059.28px;">the </span><span id="_idTextSpan008" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1559.98px;letter-spacing:-0.9px;">pictures. </span></p>
+				</div>
+			</div>
+			<div id="_idContainer008" class="_idGenObjectStyle-Disabled">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAU8AAAEWCAYAAADmTBXNAAAACXBIWXMAABcRAAAXEQHKJvM/AAAFQklEQVR4Xu3cTXEbWRhAUUMwBEMwBEMIBEMIBEMwBEEIBEMQhCBQeZtNNHqRHP9EVr/cmapJrLM4u69bvbr1uvW6L7bb7cW/tfn2/Wbnbudh5+vOFuAP87jZN+p+53bncqltpywOvBPLy8OPf5m4YIA/1XoTQ7o48CaaV5t9tR8nLgrgbzGaNu6epyO6OHCI5uXhxEsXAPA3G48db5aaOBXPzf55pueYwDm5X2rjUjitNoFztUrxHAdOnBzgI3s3oMIJcNrRgB4L5+eJkwGck9uT8dwNXE+cBODcjK1MV6fiuZ44CcA5Wh2N52a/y37pYIBzdnMsnvZyApy2ehXPjVUnwKyrl/H0gQ+AOXc/4rnZv7e+NAzA3vopnp8mhgF4djXieT8xCMCz2xHPh4lBAJ6tbFEC+H3ri4khAN4QT4BAPAEC8QQIxBMgEE+AQDwBAvEECMQTIBBPgEA8AQLxBAjEEyAQT4BAPAEC8QQIxBMgEE+AQDwBAvEECMQTIBBPgEA8AQLxBAjEEyAQT4BAPAEC8QQIxBMgEE+AQDwBAvEECMQTIBBPgEA8AQLxBAjEEyAQT4BAPAEC8QQIxBMgEE+AQDwBAvEECMQTIBBPgEA8AQLxBAjEEyAQT4BAPAEC8QQIxBMgEE+AQDwBAvEECMQTIBBPgEA8AQLxBAjEEyAQT4BAPAEC8QQIxBMgEE+AQDwBAvEECMQTIBBPgEA8AQLxBAjEEyAQT4BAPAEC8QQIxBMgEE+AQDwBAvEECMQTIBBPgEA8AQLxBAjEEyAQT4BAPAEC8QQIxBMgEE+AQDwBAvEECMQTIBBPgEA8AQLxBAjEEyAQT4BAPAEC8QQIxBMgEE+AQDwBAvEECMQTIBBPgEA8AQLxBAjEEyAQT4BAPAEC8QQIxBMgEE+AQDwBAvEECMQTIBBPgEA8AQLxBAjEEyAQT4BAPAEC8QQIxBMgEE+AQDwBAvEECMQTIBBPgEA8AQLxBAjEEyAQT4BAPAEC8QQIxBMgEE+AQDwBAvEECMQTIBBPgEA8AQLxBAjEEyAQT4BAPAEC8QQIxBMgEE+AQDwBAvEECMQTIBBPgEA8AQLxBAjEEyAQT4BAPAEC8QQIxBMgEE+AQDwBAvEECMQTIBBPgEA8AQLxBAjEEyAQT4BAPAEC8QQIxBMgEE+AQDwBAvEECMQTIBBPgEA8AQLxBAjEEyAQT4BAPAEC8QQIxBMgEE+AQDwBAvEECMQTIBBPgEA8AQLxBAjEEyAQT4BAPAEC8QQIxBMgEE+AQDwBAvEECMQTIBBPgEA8AQLxBAjEEyAQT4BAPAEC8QQIxBMgEE+AQDwBAvEECMQTIBBPgEA8AQLxBAjEEyAQT4BAPAEC8QQIxBMgEE+AQDwBAvEECMQTIBBPgEA8AQLxBAjEEyAQT4BAPAEC8QQIxBMgEE+AQDwBAvEECMQTIBjxfFwaAuC1Ec+HpSEAXhvxvF8aAuCVxxHP24lBAJ49jHheTQwC8OzuYrv9ceu+nhgGYO/mKZ6fJ4YB+Pb9cXTzKZ5u3QHmrH7G8xDQLxMHAZy767fxvJk4COCcPTw182c8DwG1YR7gfdfvxdOzT4Dj7l/28lU8DwG9mzgJwDlZv23lL/F0+w7wyvh40uVsPC83Ns4DjHBeH+vk0XgKKMCP/h0N58l4Cihwxsa+919u1afj+SKi/kQCzsHXnU9LTZyO5yGg1xt/JAEf03i2ORaJJ1ebKZ4vIjreRPIqJ/ARjAXh7VL3/pN4vojoeB46PqS82uyXuksXCfB/G60azRrtml5lHvMPIFQ8vnjC3hQAAAAASUVORK5CYII=" alt="">
+			</div>
+			<div id="_idContainer009" class="_idGenObjectStyle-Disabled">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAU0AAAEWCAYAAADiucXwAAAACXBIWXMAABcRAAAXEQHKJvM/AAAFTElEQVR4Xu3cTVUjWxhAUSREQiQgAQlIQAISWgISkICESEACCrKYMiEvl4S36H4kVad78GhqD/bsq1s1Oqv+L3a73cWf2r68Xu392NvsPe3tAL6I5+2hTXd7N3vrqaadMzlwIpKr484fZhwwwFfzuHe7t5rq3R9Fc7+D9fZQ6+cZBwXw1Y2Wjavk2fGcHDjGcnVceOoAAP5GI57XUy2cFc3t4X6l+5TAEtxPNXEqmM4ugaUZ9ztPXq6fC+b9jMUBvqOT4RRMgM/dz4rm9vAYfmoxgCW4PRvN/cDljEUAlmI8VV+fi+bjjEUAlmTzaTS3hy98pjYGWKKrz6LpXUyAz21+iubWWSbAlPXHaPrxBsB5d2/R3B6+K58aBli6p/doXs8YBuDl9XJE827GIAAvr7cjmpsZgwC8vD541QhgvqeLGUMAHIkmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQjGg+Tw0BcDCiuZkaAuBgRPNuagiAgxHNm6khAN5sRjTXMwYB2F+ZX+x2b2ebjzOGAZbu+j2atzOGAZZu9R5Nl+gA592PXr5F8xjOhxkbASzV1a/RvJqxEcASbd5b+W80j+H0ojvAf12diqZ7mwA/u/vYyZ+ieQznjxmLACzBeB1zdTaaLtMB3oyfGV3+2sdT0VxtvfAOLNenwTwZTeEEFuxpeyKYZ6MpnMACjffVV+e6eDaaH+Lp4RDwnY3L8ZupFs6O5jGcl1sPiIDvZcRynBSePbv8rWh+iOf4csgnl8DfbNx2HP8Snh3L347mh3iujju93x5unE4dJMD/ZTRqtGo0az3Vt3P+AQZtyw22O+wYAAAAAElFTkSuQmCC" alt="">
+			</div>
+			<div id="_idContainer010" class="_idGenObjectStyle-Disabled">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAU0AAAEWCAYAAADiucXwAAAACXBIWXMAABcRAAAXEQHKJvM/AAAFTElEQVR4Xu3cTVUjWxhAUSREQiQgAQlIQAISWgISkICESEACCrKYMiEvl4S36H4kVad78GhqD/bsq1s1Oqv+L3a73cWf2r68Xu392NvsPe3tAL6I5+2hTXd7N3vrqaadMzlwIpKr484fZhwwwFfzuHe7t5rq3R9Fc7+D9fZQ6+cZBwXw1Y2Wjavk2fGcHDjGcnVceOoAAP5GI57XUy2cFc3t4X6l+5TAEtxPNXEqmM4ugaUZ9ztPXq6fC+b9jMUBvqOT4RRMgM/dz4rm9vAYfmoxgCW4PRvN/cDljEUAlmI8VV+fi+bjjEUAlmTzaTS3hy98pjYGWKKrz6LpXUyAz21+iubWWSbAlPXHaPrxBsB5d2/R3B6+K58aBli6p/doXs8YBuDl9XJE827GIAAvr7cjmpsZgwC8vD541QhgvqeLGUMAHIkmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQiCZAIJoAgWgCBKIJEIgmQCCaAIFoAgSiCRCIJkAgmgCBaAIEogkQjGg+Tw0BcDCiuZkaAuBgRPNuagiAgxHNm6khAN5sRjTXMwYB2F+ZX+x2b2ebjzOGAZbu+j2atzOGAZZu9R5Nl+gA592PXr5F8xjOhxkbASzV1a/RvJqxEcASbd5b+W80j+H0ojvAf12diqZ7mwA/u/vYyZ+ieQznjxmLACzBeB1zdTaaLtMB3oyfGV3+2sdT0VxtvfAOLNenwTwZTeEEFuxpeyKYZ6MpnMACjffVV+e6eDaaH+Lp4RDwnY3L8ZupFs6O5jGcl1sPiIDvZcRynBSePbv8rWh+iOf4csgnl8DfbNx2HP8Snh3L347mh3iujju93x5unE4dJMD/ZTRqtGo0az3Vt3P+AQZtyw22O+wYAAAAAElFTkSuQmCC" alt="">
+			</div>
+			<div id="_idContainer011" class="Basic-Text-Frame">
+				<div style="width:6567.59px;height:271.95px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,12px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,12px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Body-text-center ParaOverride-1"><span id="_idTextSpan009" class="EGS-body-text-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:900.61px;letter-spacing:3px;">in</span><span id="_idTextSpan010" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1182px;"> </span><span id="_idTextSpan011" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1254.9px;letter-spacing:2.25px;">the </span><span id="_idTextSpan012" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1767.59px;letter-spacing:0px;">box</span></p>
+					<p class="EGS-Body-text-center ParaOverride-1"><span id="_idTextSpan013" class="EGS-body-text-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:4266.9px;letter-spacing:3px;">on</span><span id="_idTextSpan014" class="CharOverride-4" style="position:absolute;top:-36.15px;left:4623.3px;"> </span><span id="_idTextSpan015" class="CharOverride-4" style="position:absolute;top:-36.15px;left:4696.2px;letter-spacing:2.25px;">the </span><span id="_idTextSpan016" class="CharOverride-4" style="position:absolute;top:-36.15px;left:5208.89px;letter-spacing:0px;">box</span></p>
+				</div>
+			</div>
+			<div id="_idContainer012" class="Basic-Text-Frame">
+				<div style="width:2610.52px;height:219px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,12px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,12px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Body-text-center ParaOverride-1"><span id="_idTextSpan017" class="EGS-body-text-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:345.57px;letter-spacing:3px;">under</span><span id="_idTextSpan018" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1183.76px;"> </span><span id="_idTextSpan019" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1256.66px;letter-spacing:2.25px;">the </span><span id="_idTextSpan020" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1769.35px;letter-spacing:0px;">box </span></p>
+				</div>
+			</div>
+			<div id="_idContainer013">
+				<div style="width:8318.79px;height:744.8px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,1px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,1px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Concept-screen ParaOverride-1" lang="en-GB"><span id="_idTextSpan021" class="CharOverride-6" style="position:absolute;top:30.24px;left:0px;">The </span><span id="_idTextSpan022" class="CharOverride-6" style="position:absolute;top:30.24px;left:454.71px;">words </span><span id="_idTextSpan023" class="EGS-Rubriks-highlight CharOverride-7" style="position:absolute;top:30.24px;left:1153.57px;">in</span><span id="_idTextSpan024" class="CharOverride-6" style="position:absolute;top:30.24px;left:1364.77px;">, </span><span id="_idTextSpan025" class="EGS-Rubriks-highlight CharOverride-7" style="position:absolute;top:30.24px;left:1525.4px;">on</span><span id="_idTextSpan026" class="CharOverride-6" style="position:absolute;top:30.24px;left:1778.84px;">, </span><span id="_idTextSpan027" class="CharOverride-6" style="position:absolute;top:30.24px;left:1939.47px;">and </span><span id="_idTextSpan028" class="EGS-Rubriks-highlight CharOverride-7" style="position:absolute;top:30.24px;left:2408.58px;">under</span><span id="_idTextSpan029" class="CharOverride-6" style="position:absolute;top:30.24px;left:3023.61px;"> </span><span id="_idTextSpan030" class="CharOverride-6" style="position:absolute;top:30.24px;left:3101.05px;">tell </span><span id="_idTextSpan031" class="CharOverride-6" style="position:absolute;top:30.24px;left:3538.79px;">us </span><span id="_idTextSpan032" class="CharOverride-6" style="position:absolute;top:30.24px;left:3861.67px;">where </span><span id="_idTextSpan033" class="CharOverride-6" style="position:absolute;top:30.24px;left:4571.41px;">the </span><span id="_idTextSpan034" class="CharOverride-6" style="position:absolute;top:30.24px;left:4994.11px;">animal </span><span id="_idTextSpan035" class="CharOverride-6" style="position:absolute;top:30.24px;left:5814.9px;">is. </span><span id="_idTextSpan036" class="CharOverride-6" style="position:absolute;top:30.24px;left:6162.08px;">Such </span><span id="_idTextSpan037" class="CharOverride-6" style="position:absolute;top:30.24px;left:6775.19px;">words </span><span id="_idTextSpan038" class="CharOverride-6" style="position:absolute;top:30.24px;left:7474.05px;">are </span><span id="_idTextSpan039" class="CharOverride-6" style="position:absolute;top:430.24px;left:0px;">called </span><span id="_idTextSpan040" class="EGS-Rubriks-highlight CharOverride-7" style="position:absolute;top:430.24px;left:715.18px;">position </span><span id="_idTextSpan041" class="EGS-Rubriks-highlight CharOverride-7" style="position:absolute;top:430.24px;left:1648.92px;">words</span><span id="_idTextSpan042" class="CharOverride-6" style="position:absolute;top:430.24px;left:2270.34px;">. </span></p>
+				</div>
+			</div>
+			<div id="_idContainer014" class="_idGenObjectStyle-Disabled">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="data:image/png;base64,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" alt="">
+			</div>
+			<div id="_idContainer015" class="_idGenObjectStyle-Disabled">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="data:image/png;base64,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" alt="">
+			</div>
+			<div id="_idContainer016" class="_idGenObjectStyle-Disabled">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="data:image/png;base64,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" alt="">
+			</div>
+			<div id="_idContainer017" class="_idGenObjectStyle-Disabled">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="data:image/png;base64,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" alt="">
+			</div>
+			<div id="_idContainer018" class="Basic-Text-Frame">
+				<div style="width:274.19px;height:219px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,5.08px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,5.08px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Caption-centered ParaOverride-1"><span id="_idTextSpan043" class="CharOverride-4" style="position:absolute;top:-36.15px;left:0px;letter-spacing:1.5px;">in</span></p>
+				</div>
+			</div>
+			<div id="_idContainer019" class="Basic-Text-Frame">
+				<div style="width:349.5px;height:219px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,5.08px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,5.08px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Caption-centered ParaOverride-1"><span id="_idTextSpan044" class="CharOverride-4" style="position:absolute;top:-36.15px;left:0px;letter-spacing:1.5px;">on</span></p>
+				</div>
+			</div>
+			<div id="_idContainer020" class="Basic-Text-Frame">
+				<div style="width:818.68px;height:219px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,5.08px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,5.08px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Caption-centered ParaOverride-1"><span id="_idTextSpan045" class="CharOverride-4" style="position:absolute;top:-36.15px;left:0px;letter-spacing:2.4px;">under</span></p>
+				</div>
+			</div>
+			<div id="_idContainer021">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_413857666_[Converted].png" alt="">
+			</div>
+			<div id="_idContainer022">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_658017058_[Converted].png" alt="">
+			</div>
+			<div id="_idContainer023">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_420697240_[Converted].png" alt="">
+			</div>
+			<div id="_idContainer024">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_420697240_[Converted]1.png" alt="">
+			</div>
+			<div id="_idContainer025">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_420697240_[Converted]2.png" alt="">
+			</div>
+			<div id="_idContainer026">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_472194871.png" alt="">
+			</div>
+			<div id="_idContainer027">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_565114864_[Converted].png" alt="">
+			</div>
+			<div id="_idContainer028">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/newspaper-1389980.png" alt="">
+			</div>
+			<div id="_idContainer029">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_565114864_[Converted]1.png" alt="">
+			</div>
+		</div>
+                    </div>
+                    <div class="bb-custom-side second back" onmouseenter="SetMarkedPageSecond()">
+                      <div class="secondsub" style="position:absolute;overflow:hidden;left:0px;top:0px;-webkit-transform:translate(612.00px,0.00px);-ms-transform:translate(612.00px,0.00px);transform:translate(612.00px,0.00px);width:612.00px;height:792.00px">
+			<div id="_idContainer030" class="Object-Style-2 _idGenObjectStyle-Disabled">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAYAAABoCAYAAADSMoFiAAAACXBIWXMAABcRAAAXEQHKJvM/AAAAMUlEQVRIS2Ooc5Q5AMT/0TEDnSQu4JLAEByVGJUYlRiVGJUYlRiVGJUYlaC9xAEYBgDT3IF2PKTqtgAAAABJRU5ErkJggg==" alt="">
+			</div>
+			<div id="_idContainer031" class="_idGenObjectStyle-Disabled">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAeCAYAAABe3VzdAAAACXBIWXMAABcRAAAXEQHKJvM/AAAAeElEQVRYR+3QQQ2AMAyF4UqYJhRMAhZwRFCCBCRMwhyU9sCFS5e8hI7kHb7ba/KnoqqybEc1zegkulm97YmLDrJUD5zpc29NBkapGIhiIIqBKAaiGIhiIIqBKAaiGIhiIIqBqF8E9miUyQP3aJTo9MBiroHx17yp3Glp5aidqGoPAAAAAElFTkSuQmCC" alt="">
+			</div>
+			<div id="_idContainer032" class="Basic-Text-Frame">
+				<div style="width:384.59px;height:181.52px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,4.27px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,4.27px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Folio ParaOverride-1"><span id="_idTextSpan046" class="CharOverride-1" style="position:absolute;top:-19.65px;left:100.16px;letter-spacing:0.8px;">55</span></p>
+				</div>
+			</div>
+			<div id="_idContainer033">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="data:image/png;base64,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" alt="">
+			</div>
+			<div id="_idContainer034" class="Basic-Text-Frame">
+				<div style="width:10074.77px;height:219px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,30px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,30px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Rubriks-questions ParaOverride-1"><span id="_idTextSpan047" class="CharOverride-8" style="position:absolute;top:-36.15px;left:0px;">1. </span><span id="_idTextSpan048" class="CharOverride-9" style="position:absolute;top:-36.15px;left:380.99px;letter-spacing:-0.12px;">Look </span><span id="_idTextSpan049" class="CharOverride-9" style="position:absolute;top:-36.15px;left:1130.08px;">at </span><span id="_idTextSpan050" class="CharOverride-9" style="position:absolute;top:-36.15px;left:1455.57px;">the </span><span id="_idTextSpan051" class="CharOverride-9" style="position:absolute;top:-36.15px;left:1962.26px;letter-spacing:-1.14px;">pictures. </span><span id="_idTextSpan052" class="CharOverride-9" style="position:absolute;top:-36.15px;left:3222.55px;letter-spacing:-2.5px;">Write </span><span id="_idTextSpan053" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:4047.84px;">in</span><span id="_idTextSpan054" class="CharOverride-9" style="position:absolute;top:-36.15px;left:4323.24px;">, </span><span id="_idTextSpan055" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:4480.44px;">on</span><span id="_idTextSpan056" class="CharOverride-9" style="position:absolute;top:-36.15px;left:4830.83px;">, </span><span id="_idTextSpan057" class="CharOverride-9" style="position:absolute;top:-36.15px;left:4988.03px;letter-spacing:0px;">or </span><span id="_idTextSpan058" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:5355.22px;">under</span><span id="_idTextSpan059" class="CharOverride-9" style="position:absolute;top:-36.15px;left:6178.41px;"> </span><span id="_idTextSpan060" class="CharOverride-9" style="position:absolute;top:-36.15px;left:6245.61px;letter-spacing:0px;">in </span><span id="_idTextSpan061" class="CharOverride-9" style="position:absolute;top:-36.15px;left:6588.2px;letter-spacing:0px;">the </span><span id="_idTextSpan062" class="CharOverride-9" style="position:absolute;top:-36.15px;left:7094.9px;letter-spacing:-1.54px;">blanks. </span></p>
+				</div>
+			</div>
+			<div id="_idContainer035" class="Basic-Text-Frame">
+				<div style="width:10074.77px;height:219px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,30px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,30px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Rubriks-questions ParaOverride-1"><span id="_idTextSpan063" class="CharOverride-8" style="position:absolute;top:-36.15px;left:0px;">2. </span><span id="_idTextSpan064" class="CharOverride-9" style="position:absolute;top:-36.15px;left:380.99px;letter-spacing:-1.02px;">Fill </span><span id="_idTextSpan065" class="CharOverride-9" style="position:absolute;top:-36.15px;left:894.88px;">in </span><span id="_idTextSpan066" class="CharOverride-9" style="position:absolute;top:-36.15px;left:1237.48px;">the </span><span id="_idTextSpan067" class="CharOverride-9" style="position:absolute;top:-36.15px;left:1744.17px;letter-spacing:-1.07px;">blanks </span><span id="_idTextSpan068" class="CharOverride-9" style="position:absolute;top:-36.15px;left:2718.86px;">with</span><span id="_idTextSpan069" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:3328.75px;"> </span><span id="_idTextSpan070" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:3395.95px;">in</span><span id="_idTextSpan071" class="CharOverride-9" style="position:absolute;top:-36.15px;left:3671.34px;">, </span><span id="_idTextSpan072" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:3828.54px;">on</span><span id="_idTextSpan073" class="CharOverride-9" style="position:absolute;top:-36.15px;left:4178.93px;">, </span><span id="_idTextSpan074" class="CharOverride-9" style="position:absolute;top:-36.15px;left:4336.13px;">or </span><span id="_idTextSpan075" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:4703.32px;letter-spacing:-5.82px;">under</span><span id="_idTextSpan076" class="CharOverride-9" style="position:absolute;top:-36.15px;left:5497.42px;">. </span><span id="_idTextSpan077" class="CharOverride-9" style="position:absolute;top:-36.15px;left:5650.72px;letter-spacing:0px;">The </span><span id="_idTextSpan078" class="CharOverride-9" style="position:absolute;top:-36.15px;left:6240.51px;letter-spacing:-0.73px;">pictures </span><span id="_idTextSpan079" class="CharOverride-9" style="position:absolute;top:-36.15px;left:7423.4px;letter-spacing:0px;">will </span><span id="_idTextSpan080" class="CharOverride-9" style="position:absolute;top:-36.15px;left:8001.49px;letter-spacing:-1.8px;">help </span><span id="_idTextSpan081" class="CharOverride-9" style="position:absolute;top:-36.15px;left:8668.69px;letter-spacing:-1.8px;">you. </span></p>
+				</div>
+			</div>
+			<div id="_idContainer036" class="Basic-Text-Frame">
+				<div style="width:10814.18px;height:3610.68px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,5.08px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,5.08px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Rubriks-body ParaOverride-1"><span id="_idTextSpan082" class="EGS-abc-numbering CharOverride-10" style="position:absolute;top:-2.13px;left:0px;letter-spacing:7.8px;">a)</span><span id="_idTextSpan083" class="CharOverride-11" style="position:absolute;top:-36.15px;left:236.07px;"> </span><span id="_idTextSpan084" class="CharOverride-12" style="position:absolute;top:-36.15px;left:245.97px;"> </span><span id="_idTextSpan085" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:-36.15px;left:537.55px;letter-spacing:-56px;" lang="en-GB">______________ </span><span id="_idTextSpan086" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1857.82px;" lang="en-GB"> </span><span id="_idTextSpan087" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:-36.15px;left:1927.72px;" lang="en-GB"> </span><span id="_idTextSpan088" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1967.3px;" lang="en-GB">the </span><span id="_idTextSpan089" class="CharOverride-4" style="position:absolute;top:-36.15px;left:2467.99px;letter-spacing:-2px;" lang="en-GB">box</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1"><span id="_idTextSpan090" class="EGS-abc-numbering CharOverride-10" style="position:absolute;top:3197.87px;left:0px;letter-spacing:7.8px;">c)</span><span id="_idTextSpan091" class="CharOverride-11" style="position:absolute;top:3163.85px;left:230.61px;"> </span><span id="_idTextSpan092" class="CharOverride-12" style="position:absolute;top:3163.85px;left:240.51px;"> </span><span id="_idTextSpan093" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:3163.85px;left:532.09px;letter-spacing:-56px;" lang="en-GB">______________ </span><span id="_idTextSpan094" class="CharOverride-4" style="position:absolute;top:3163.85px;left:1852.36px;" lang="en-GB"> </span><span id="_idTextSpan095" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:3163.85px;left:1922.26px;" lang="en-GB"> </span><span id="_idTextSpan096" class="CharOverride-4" style="position:absolute;top:3163.85px;left:1961.84px;" lang="en-GB">the </span><span id="_idTextSpan097" class="CharOverride-4" style="position:absolute;top:3163.85px;left:2462.54px;letter-spacing:-0.6px;" lang="en-GB">table</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1"><span id="_idTextSpan098" class="EGS-abc-numbering CharOverride-10" style="position:absolute;top:-2.13px;left:5457.09px;letter-spacing:6.37px;">b)</span><span id="_idTextSpan099" class="CharOverride-11" style="position:absolute;top:-36.15px;left:5707.99px;"> </span><span id="_idTextSpan100" class="CharOverride-12" style="position:absolute;top:-36.15px;left:5717.88px;"> </span><span id="_idTextSpan101" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:-36.15px;left:6009.47px;letter-spacing:-56px;" lang="en-GB">______________ </span><span id="_idTextSpan102" class="CharOverride-4" style="position:absolute;top:-36.15px;left:7329.74px;" lang="en-GB"> </span><span id="_idTextSpan103" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:-36.15px;left:7399.63px;" lang="en-GB"> </span><span id="_idTextSpan104" class="CharOverride-4" style="position:absolute;top:-36.15px;left:7439.22px;" lang="en-GB">the </span><span id="_idTextSpan105" class="CharOverride-4" style="position:absolute;top:-36.15px;left:7939.91px;letter-spacing:-0.66px;" lang="en-GB">bench</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1"><span id="_idTextSpan106" class="EGS-abc-numbering CharOverride-10" style="position:absolute;top:3197.87px;left:5457.09px;letter-spacing:7.8px;">d)</span><span id="_idTextSpan107" class="CharOverride-11" style="position:absolute;top:3163.85px;left:5708.24px;"> </span><span id="_idTextSpan108" class="CharOverride-12" style="position:absolute;top:3163.85px;left:5718.14px;"> </span><span id="_idTextSpan109" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:3163.85px;left:6009.72px;letter-spacing:-56px;" lang="en-GB">______________ </span><span id="_idTextSpan110" class="CharOverride-4" style="position:absolute;top:3163.85px;left:7329.99px;" lang="en-GB"> </span><span id="_idTextSpan111" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:3163.85px;left:7399.89px;" lang="en-GB"> </span><span id="_idTextSpan112" class="CharOverride-4" style="position:absolute;top:3163.85px;left:7439.47px;" lang="en-GB">the </span><span id="_idTextSpan113" class="CharOverride-4" style="position:absolute;top:3163.85px;left:7940.16px;letter-spacing:-1.12px;" lang="en-GB">umbrella</span></p>
+				</div>
+			</div>
+			<div id="_idContainer037">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="data:image/png;base64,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" alt="">
+			</div>
+			<div id="_idContainer038" class="Basic-Text-Frame">
+				<div style="width:6640px;height:5657.45px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,5.08px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,5.08px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Rubriks-body-numbered ParaOverride-1" lang="en-GB"><span id="_idTextSpan114" class="CharOverride-4" style="position:absolute;top:-36.15px;left:572.25px;letter-spacing:-0.75px;">Jim </span><span id="_idTextSpan115" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1111.04px;">is </span><span id="_idTextSpan116" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1400.53px;letter-spacing:-0.67px;">sleeping </span><span id="_idTextSpan117" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:-36.15px;left:2591.51px;letter-spacing:-56px;">______________ </span><span id="_idTextSpan118" class="CharOverride-4" style="position:absolute;top:-36.15px;left:3911.77px;"> </span><span id="_idTextSpan119" class="CharOverride-12" style="position:absolute;top:-36.15px;left:3981.67px;" lang="en-US"> </span><span id="_idTextSpan120" class="CharOverride-4" style="position:absolute;top:-36.15px;left:4054.57px;">the </span><span id="_idTextSpan121" class="CharOverride-4" style="position:absolute;top:-36.15px;left:4555.26px;letter-spacing:-1.5px;">blanket. </span></p>
+					<p class="EGS-Rubriks-body-numbered ParaOverride-1" lang="en-GB"><span id="_idTextSpan122" class="CharOverride-4" style="position:absolute;top:1963.85px;left:587.08px;">The </span><span id="_idTextSpan123" class="CharOverride-4" style="position:absolute;top:1963.85px;left:1171.47px;text-rendering:optimizeLegibility;letter-spacing:-0.6px;">fish </span><span id="_idTextSpan124" class="CharOverride-4" style="position:absolute;top:1963.85px;left:1733.96px;">is </span><span id="_idTextSpan125" class="CharOverride-4" style="position:absolute;top:1963.85px;left:2023.45px;">swimming</span><span id="_idTextSpan126" class="CharOverride-4" style="position:absolute;top:1963.85px;left:3439.42px;"> </span><span id="_idTextSpan127" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:1963.85px;left:3509.32px;letter-spacing:-56px;">______________ </span><span id="_idTextSpan128" class="CharOverride-4" style="position:absolute;top:1963.85px;left:4829.58px;"> </span><span id="_idTextSpan129" class="CharOverride-12" style="position:absolute;top:1963.85px;left:4899.48px;" lang="en-US"> </span><span id="_idTextSpan130" class="CharOverride-4" style="position:absolute;top:1963.85px;left:4972.38px;">the </span><span id="_idTextSpan131" class="CharOverride-4" style="position:absolute;top:1963.85px;left:5473.07px;letter-spacing:-1px;">bowl. </span></p>
+					<p class="EGS-Rubriks-body-numbered ParaOverride-1" lang="en-GB"><span id="_idTextSpan132" class="CharOverride-4" style="position:absolute;top:3963.85px;left:566.79px;">The </span><span id="_idTextSpan133" class="CharOverride-4" style="position:absolute;top:3963.85px;left:1151.18px;letter-spacing:-1.8px;">lamp </span><span id="_idTextSpan134" class="CharOverride-4" style="position:absolute;top:3963.85px;left:1899.37px;">is </span><span id="_idTextSpan135" class="CharOverride-4" style="position:absolute;top:3963.85px;left:2188.86px;letter-spacing:-3px;">kept</span><span id="_idTextSpan136" class="CharOverride-4" style="position:absolute;top:3963.85px;left:2766.36px;"> </span><span id="_idTextSpan137" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:3963.85px;left:2836.26px;letter-spacing:-56px;">______________ </span><span id="_idTextSpan138" class="CharOverride-4" style="position:absolute;top:3963.85px;left:4156.52px;"> </span><span id="_idTextSpan139" class="CharOverride-12" style="position:absolute;top:3963.85px;left:4226.42px;" lang="en-US"> </span><span id="_idTextSpan140" class="CharOverride-4" style="position:absolute;top:3963.85px;left:4299.32px;">the </span><span id="_idTextSpan141" class="CharOverride-4" style="position:absolute;top:3963.85px;left:4800.01px;letter-spacing:-1.67px;">table. </span></p>
+				</div>
+			</div>
+			<div id="_idContainer039">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_332358599_[Converted].png" alt="">
+			</div>
+			<div id="_idContainer040">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_122936878_[Converted].png" alt="">
+			</div>
+			<div id="_idContainer041">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/2856_[Converted].png" alt="">
+			</div>
+			<div id="_idContainer042">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_565114864_[Converted]2.png" alt="">
+			</div>
+			<div id="_idContainer043">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_650898133_[Converted].png" alt="">
+			</div>
+						  <img xmlns="http://www.w3.org/1999/xhtml" src="../img/click-icon.png" class="vdo_icon" alt="" id="myBtn2">
+						  <img xmlns="http://www.w3.org/1999/xhtml" src="../img/click-icon.png" class="vdo_icon" alt="" id="myBtn3">
+		</div>
+                    </div>
+                  </div>
+                  <!--Book Pages 1, 2 Start -->
+                  <div class="bb-item page" id="page1">
+                    <div class="bb-custom-side front first" onmouseenter="SetMarkedPageOne()">
+                      <div style="position:absolute;overflow:hidden;left:0px;top:0px;-webkit-transform:translate(0.00px,0.00px);-ms-transform:translate(0.00px,0.00px);transform:translate(0.00px,0.00px);width:612.00px;height:792.00px">
+			<div id="_idContainer044" class="Object-Style-2 _idGenObjectStyle-Disabled">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAYAAABqCAYAAACf+iBpAAAACXBIWXMAABcRAAAXEQHKJvM/AAAAL0lEQVRIS2Ooc5T5jw0zjEqMSoxKjEqMSoxKjEqMSoxKjErgkNgAxAegGMRuAGEAoMKXu4WW2noAAAAASUVORK5CYII=" alt="">
+			</div>
+			<div id="_idContainer045" class="_idGenObjectStyle-Disabled">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAeCAYAAABe3VzdAAAACXBIWXMAABcRAAAXEQHKJvM/AAAAeElEQVRYR+3QQQ2AMAyF4UqYJhRMAhZwRFCCBCRMwhyU9sCFS5e8hI7kHb7ba/KnoqqybEc1zegkulm97YmLDrJUD5zpc29NBkapGIhiIIqBKAaiGIhiIIqBKAaiGIhiIIqBqF8E9miUyQP3aJTo9MBiroHx17yp3Glp5aidqGoPAAAAAElFTkSuQmCC" alt="">
+			</div>
+			<div id="_idContainer046" class="Basic-Text-Frame">
+				<div style="width:384.59px;height:181.52px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,4.27px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,4.27px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Folio ParaOverride-1" lang="en-US"><span id="_idTextSpan142" class="CharOverride-1" style="position:absolute;top:-19.65px;left:100.16px;letter-spacing:0.8px;">56</span></p>
+				</div>
+			</div>
+			<div id="_idContainer047" class="Basic-Text-Frame">
+				<div style="width:10080px;height:4226.9px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,5.08px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,5.08px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Rubriks-body-numbered ParaOverride-1"><span id="_idTextSpan143" class="CharOverride-4" style="position:absolute;top:-36.15px;left:587.33px;">The </span><span id="_idTextSpan144" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1171.72px;letter-spacing:-0.79px;">clothes </span><span id="_idTextSpan145" class="CharOverride-4" style="position:absolute;top:-36.15px;left:2196.81px;letter-spacing:-1.12px;">are </span><span id="_idTextSpan146" class="CharOverride-4" style="position:absolute;top:-36.15px;left:2694.8px;letter-spacing:-0.21px;">hanging</span><span id="_idTextSpan147" class="CharOverride-4" style="position:absolute;top:-36.15px;left:3790.08px;"> </span><span id="_idTextSpan148" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:-36.15px;left:3859.98px;letter-spacing:-56px;">______________ </span><span id="_idTextSpan149" class="CharOverride-4" style="position:absolute;top:-36.15px;left:5180.25px;"> </span><span id="_idTextSpan150" class="CharOverride-12" style="position:absolute;top:-36.15px;left:5250.14px;" lang="en-US"> </span><span id="_idTextSpan151" class="CharOverride-4" style="position:absolute;top:-36.15px;left:5323.04px;letter-spacing:0px;">the </span><span id="_idTextSpan152" class="CharOverride-4" style="position:absolute;top:-36.15px;left:5823.73px;letter-spacing:-1.05px;">cupboard. </span></p>
+					<p class="EGS-Rubriks-body-numbered ParaOverride-1"><span id="_idTextSpan153" class="CharOverride-4" style="position:absolute;top:1963.85px;left:567.32px;">The </span><span id="_idTextSpan154" class="CharOverride-4" style="position:absolute;top:1963.85px;left:1151.71px;text-rendering:optimizeLegibility;">gifts </span><span id="_idTextSpan155" class="CharOverride-4" style="position:absolute;top:1963.85px;left:1789.79px;letter-spacing:-1.12px;">are </span><span id="_idTextSpan156" class="CharOverride-4" style="position:absolute;top:1963.85px;left:2287.78px;letter-spacing:-3px;">kept</span><span id="_idTextSpan157" class="CharOverride-4" style="position:absolute;top:1963.85px;left:2865.28px;"> </span><span id="_idTextSpan158" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:1963.85px;left:2935.18px;letter-spacing:-56px;">______________ </span><span id="_idTextSpan159" class="CharOverride-4" style="position:absolute;top:1963.85px;left:4255.45px;"> </span><span id="_idTextSpan160" class="CharOverride-12" style="position:absolute;top:1963.85px;left:4325.34px;" lang="en-US"> </span><span id="_idTextSpan161" class="CharOverride-4" style="position:absolute;top:1963.85px;left:4398.24px;">the </span><span id="_idTextSpan162" class="CharOverride-4" style="position:absolute;top:1963.85px;left:4898.93px;letter-spacing:-1.95px;">tree. </span></p>
+					<p class="EGS-Rubriks-body-numbered ParaOverride-1"><span id="_idTextSpan163" class="CharOverride-4" style="position:absolute;top:3963.85px;left:555.35px;">The </span><span id="_idTextSpan164" class="CharOverride-4" style="position:absolute;top:3963.85px;left:1139.74px;letter-spacing:-0.6px;">bird </span><span id="_idTextSpan165" class="CharOverride-4" style="position:absolute;top:3963.85px;left:1766.13px;">is </span><span id="_idTextSpan166" class="CharOverride-4" style="position:absolute;top:3963.85px;left:2055.62px;letter-spacing:0.39px;">sitting</span><span id="_idTextSpan167" class="CharOverride-4" style="position:absolute;top:3963.85px;left:2899.49px;"> </span><span id="_idTextSpan168" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:3963.85px;left:2969.39px;letter-spacing:-56px;">______________ </span><span id="_idTextSpan169" class="CharOverride-4" style="position:absolute;top:3963.85px;left:4289.66px;"> </span><span id="_idTextSpan170" class="CharOverride-12" style="position:absolute;top:3963.85px;left:4359.55px;" lang="en-US"> </span><span id="_idTextSpan171" class="CharOverride-4" style="position:absolute;top:3963.85px;left:4432.45px;">the </span><span id="_idTextSpan172" class="CharOverride-4" style="position:absolute;top:3963.85px;left:4933.14px;letter-spacing:-1.2px;">box. </span></p>
+				</div>
+			</div>
+			<div id="_idContainer048" class="Basic-Text-Frame">
+				<div style="width:10080px;height:7419px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,5.08px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,5.08px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Rubriks-body ParaOverride-1"><span id="_idTextSpan173" class="CharOverride-4" style="position:absolute;top:-36.15px;left:0px;">The </span><span id="_idTextSpan174" class="CharOverride-4" style="position:absolute;top:-36.15px;left:584.39px;letter-spacing:-0.7px;">children </span><span id="_idTextSpan175" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1785.27px;letter-spacing:-1.12px;">are </span><span id="_idTextSpan176" class="CharOverride-4" style="position:absolute;top:-36.15px;left:2283.26px;">in </span><span id="_idTextSpan177" class="CharOverride-4" style="position:absolute;top:-36.15px;left:2624.35px;">the </span><span id="_idTextSpan178" class="CharOverride-4" style="position:absolute;top:-36.15px;left:3125.04px;letter-spacing:-0.8px;">park. </span><span id="_idTextSpan179" class="CharOverride-4" style="position:absolute;top:-36.15px;left:3898.73px;letter-spacing:-0.37px;">Dan </span><span id="_idTextSpan180" class="CharOverride-4" style="position:absolute;top:-36.15px;left:4514.62px;">is </span><span id="_idTextSpan181" class="CharOverride-4" style="position:absolute;top:-36.15px;left:4804.11px;letter-spacing:-0.75px;">reading </span><span id="_idTextSpan182" class="CharOverride-4" style="position:absolute;top:-36.15px;left:5897.29px;letter-spacing:0px;">a </span><span id="_idTextSpan183" class="CharOverride-4" style="position:absolute;top:-36.15px;left:6119.88px;letter-spacing:-0.5px;">book. </span><span id="_idTextSpan184" class="CharOverride-4" style="position:absolute;top:1763.85px;left:0px;letter-spacing:-2px;">He </span><span id="_idTextSpan185" class="CharOverride-4" style="position:absolute;top:1763.85px;left:453.59px;">is </span><span id="_idTextSpan186" class="CharOverride-4" style="position:absolute;top:1763.85px;left:743.08px;letter-spacing:0.34px;">sitting </span><span id="_idTextSpan187" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:1763.85px;left:1656.86px;letter-spacing:-57.78px;" lang="en-US">__________________________ </span><span id="_idTextSpan188" class="CharOverride-12" style="position:absolute;top:1763.85px;left:4139.89px;" lang="en-US"> </span><span id="_idTextSpan189" class="CharOverride-4" style="position:absolute;top:1763.85px;left:4212.78px;">a </span><span id="_idTextSpan190" class="CharOverride-4" style="position:absolute;top:1763.85px;left:4435.37px;letter-spacing:-1.95px;">tree. </span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1"><span id="_idTextSpan191" class="CharOverride-4" style="position:absolute;top:3563.85px;left:0px;">	</span><span id="_idTextSpan192" class="CharOverride-4" style="position:absolute;top:3563.85px;left:2880px;letter-spacing:-1.5px;">Sue </span><span id="_idTextSpan193" class="CharOverride-4" style="position:absolute;top:3563.85px;left:3425.39px;">is </span><span id="_idTextSpan194" class="CharOverride-4" style="position:absolute;top:3563.85px;left:3714.88px;letter-spacing:0.34px;">sitting </span><span id="_idTextSpan195" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:3563.85px;left:4628.66px;letter-spacing:-57.78px;" lang="en-US">__________________________ </span><span id="_idTextSpan196" class="CharOverride-12" style="position:absolute;top:3563.85px;left:7111.69px;" lang="en-US"> </span><span id="_idTextSpan197" class="CharOverride-4" style="position:absolute;top:3563.85px;left:7184.58px;letter-spacing:0px;">the </span><span id="_idTextSpan198" class="CharOverride-4" style="position:absolute;top:3563.85px;left:7685.27px;letter-spacing:0px;">swing. </span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1"><span id="_idTextSpan199" class="CharOverride-4" style="position:absolute;top:5363.85px;left:0px;">Pat </span><span id="_idTextSpan200" class="CharOverride-4" style="position:absolute;top:5363.85px;left:496.79px;letter-spacing:-0.37px;">and </span><span id="_idTextSpan201" class="CharOverride-4" style="position:absolute;top:5363.85px;left:1069.78px;">Kim </span><span id="_idTextSpan202" class="CharOverride-4" style="position:absolute;top:5363.85px;left:1699.46px;letter-spacing:-1.12px;">are </span><span id="_idTextSpan203" class="CharOverride-4" style="position:absolute;top:5363.85px;left:2197.45px;letter-spacing:-1.12px;">playing </span><span id="_idTextSpan204" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:5363.85px;left:3255.53px;letter-spacing:-57.78px;" lang="en-US">__________________________ </span><span id="_idTextSpan205" class="CharOverride-12" style="position:absolute;top:5363.85px;left:5738.56px;" lang="en-US"> </span><span id="_idTextSpan206" class="CharOverride-4" style="position:absolute;top:5363.85px;left:5811.46px;letter-spacing:0px;">the </span><span id="_idTextSpan207" class="CharOverride-4" style="position:absolute;top:5363.85px;left:6312.15px;letter-spacing:-0.83px;">sandpit. </span></p>
+				</div>
+			</div>
+			<div id="_idContainer049" class="Basic-Text-Frame">
+				<div style="width:10074.77px;height:219px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,30px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,30px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Rubriks-questions ParaOverride-1" lang="en-US"><span id="_idTextSpan208" class="CharOverride-8" style="position:absolute;top:-36.15px;left:0px;">3. </span><span id="_idTextSpan209" class="CharOverride-9" style="position:absolute;top:-36.15px;left:380.99px;letter-spacing:-0.7px;">Complete </span><span id="_idTextSpan210" class="CharOverride-9" style="position:absolute;top:-36.15px;left:1751.38px;">this </span><span id="_idTextSpan211" class="CharOverride-9" style="position:absolute;top:-36.15px;left:2328.86px;letter-spacing:0.7px;">story </span><span id="_idTextSpan212" class="CharOverride-9" style="position:absolute;top:-36.15px;left:3092.65px;">with </span><span id="_idTextSpan213" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:3769.73px;">in</span><span id="_idTextSpan214" class="CharOverride-9" style="position:absolute;top:-36.15px;left:4045.13px;">, </span><span id="_idTextSpan215" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:4202.33px;">on</span><span id="_idTextSpan216" class="CharOverride-9" style="position:absolute;top:-36.15px;left:4552.72px;">, </span><span id="_idTextSpan217" class="CharOverride-9" style="position:absolute;top:-36.15px;left:4709.92px;">or </span><span id="_idTextSpan218" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:5077.11px;letter-spacing:-5.82px;">under</span><span id="_idTextSpan219" class="CharOverride-9" style="position:absolute;top:-36.15px;left:5871.2px;">. </span></p>
+				</div>
+			</div>
+			<div id="_idContainer050">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_498461515_[Converted].png" alt="">
+			</div>
+			<div id="_idContainer051">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_251127718_[Converted]_2.png" alt="">
+			</div>
+			<div id="_idContainer052">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_563835607_[Converted].png" alt="">
+			</div>
+			<div id="_idContainer053">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="data:image/png;base64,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" alt="">
+			</div>
+			<div id="_idContainer054">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_345042842_[Converted].png" alt="">
+			</div>
+			<div id="_idContainer055">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_164077706_[Converted].png" alt="">
+			</div>
+						  <img xmlns="http://www.w3.org/1999/xhtml" src="../img/click-icon.png" class="vdo_icon" alt="" id="myBtn4">
+		</div>
+                    </div>
+                    <div class="bb-custom-side second back" onmouseenter="SetMarkedPageSecond()">
+                      <div class="secondsub" style="position:absolute;overflow:hidden;left:0px;top:0px;-webkit-transform:translate(612.00px,0.00px);-ms-transform:translate(612.00px,0.00px);transform:translate(612.00px,0.00px);width:612.00px;height:792.00px">
+			<div id="_idContainer056" class="Object-Style-2 _idGenObjectStyle-Disabled">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAYAAABoCAYAAADSMoFiAAAACXBIWXMAABcRAAAXEQHKJvM/AAAAMUlEQVRIS2Ooc5Q5AMT/0TEDnSQu4JLAEByVGJUYlRiVGJUYlRiVGJUYlaC9xAEYBgDT3IF2PKTqtgAAAABJRU5ErkJggg==" alt="">
+			</div>
+			<div id="_idContainer057" class="_idGenObjectStyle-Disabled">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAeCAYAAABe3VzdAAAACXBIWXMAABcRAAAXEQHKJvM/AAAAeElEQVRYR+3QQQ2AMAyF4UqYJhRMAhZwRFCCBCRMwhyU9sCFS5e8hI7kHb7ba/KnoqqybEc1zegkulm97YmLDrJUD5zpc29NBkapGIhiIIqBKAaiGIhiIIqBKAaiGIhiIIqBqF8E9miUyQP3aJTo9MBiroHx17yp3Glp5aidqGoPAAAAAElFTkSuQmCC" alt="">
+			</div>
+			<div id="_idContainer058" class="Basic-Text-Frame">
+				<div style="width:384.59px;height:181.52px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,4.27px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,4.27px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Folio ParaOverride-1" lang="en-US"><span id="_idTextSpan220" class="CharOverride-1" style="position:absolute;top:-19.65px;left:100.16px;letter-spacing:0.8px;">57</span></p>
+				</div>
+			</div>
+			<div id="_idContainer059">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_287814320_[Converted].png" alt="">
+			</div>
+			<div id="_idContainer060" class="Basic-Text-Frame">
+				<div style="width:10074.77px;height:619px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,30px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,30px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Rubriks-questions ParaOverride-1" lang="en-US"><span id="_idTextSpan221" class="CharOverride-8" style="position:absolute;top:-36.15px;left:0px;">4. </span><span id="_idTextSpan222" class="CharOverride-9" style="position:absolute;top:-36.15px;left:380.99px;letter-spacing:-2.5px;">Write </span><span id="_idTextSpan223" class="CharOverride-9" style="position:absolute;top:-36.15px;left:1206.28px;letter-spacing:-1.8px;">where </span><span id="_idTextSpan224" class="CharOverride-9" style="position:absolute;top:-36.15px;left:2120.08px;">the </span><span id="_idTextSpan225" class="CharOverride-9" style="position:absolute;top:-36.15px;left:2626.77px;letter-spacing:-0.26px;">animals </span><span id="_idTextSpan226" class="CharOverride-9" style="position:absolute;top:-36.15px;left:3776.66px;letter-spacing:-2.16px;">are. </span><span id="_idTextSpan227" class="CharOverride-9" style="position:absolute;top:-36.15px;left:4366.45px;letter-spacing:-3px;">Use </span><span id="_idTextSpan228" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:4928.05px;letter-spacing:0px;">in</span><span id="_idTextSpan229" class="CharOverride-9" style="position:absolute;top:-36.15px;left:5203.44px;">, </span><span id="_idTextSpan230" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:5360.64px;letter-spacing:0px;">on</span><span id="_idTextSpan231" class="CharOverride-9" style="position:absolute;top:-36.15px;left:5711.03px;">, </span><span id="_idTextSpan232" class="CharOverride-9" style="position:absolute;top:-36.15px;left:5868.23px;letter-spacing:0px;">or </span><span id="_idTextSpan233" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:6235.42px;letter-spacing:-5.82px;">under</span><span id="_idTextSpan234" class="CharOverride-9" style="position:absolute;top:-36.15px;left:7029.52px;">. </span><span id="_idTextSpan235" class="CharOverride-9" style="position:absolute;top:-36.15px;left:7186.71px;letter-spacing:0px;">One </span><span id="_idTextSpan236" class="CharOverride-9" style="position:absolute;top:-36.15px;left:7802.91px;letter-spacing:-0.3px;">has </span><span id="_idTextSpan237" class="CharOverride-9" style="position:absolute;top:-36.15px;left:8340.8px;letter-spacing:0.24px;">been </span><span id="_idTextSpan238" class="CharOverride-9" style="position:absolute;top:363.85px;left:0px;"> </span><span id="_idTextSpan239" class="CharOverride-9" style="position:absolute;top:363.85px;left:336px;">done </span><span id="_idTextSpan240" class="CharOverride-9" style="position:absolute;top:363.85px;left:1082.09px;letter-spacing:-0.97px;">for </span><span id="_idTextSpan241" class="CharOverride-9" style="position:absolute;top:363.85px;left:1552.78px;letter-spacing:-1.8px;">you. </span></p>
+				</div>
+			</div>
+			<div id="_idContainer061" class="Basic-Text-Frame">
+				<div style="width:6876px;height:12754.04px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,5.08px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,5.08px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Rubriks-body ParaOverride-1" lang="en-US"><span id="_idTextSpan242" class="EGS-abc-numbering CharOverride-10" style="position:absolute;top:-2.13px;left:0px;letter-spacing:7.8px;">a)</span><span id="_idTextSpan243" class="CharOverride-11" style="position:absolute;top:-36.15px;left:236.07px;"> </span><span id="_idTextSpan244" class="CharOverride-12" style="position:absolute;top:-36.15px;left:245.97px;"> </span><span id="_idTextSpan245" class="CharOverride-4" style="position:absolute;top:-36.15px;left:528.55px;letter-spacing:-0.5px;" lang="en-GB">Where </span><span id="_idTextSpan246" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1497.24px;" lang="en-GB">is </span><span id="_idTextSpan247" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1786.73px;" lang="en-GB">the </span><span id="_idTextSpan248" class="CharOverride-4" style="position:absolute;top:-36.15px;left:2287.42px;letter-spacing:-0.97px;" lang="en-GB">giraffe?</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1" lang="en-US"><span id="_idTextSpan249" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:763.85px;left:0px;"> </span><span id="_idTextSpan250" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:763.85px;left:19.79px;letter-spacing:-58.87px;">____________________________________________________ </span><span id="_idTextSpan251" class="CharOverride-4" style="position:absolute;top:763.85px;left:4966.06px;" lang="en-GB"> </span><span id="_idTextSpan252" class="CharOverride-4" style="position:absolute;top:763.85px;left:5035.95px;letter-spacing:-3.36px;" lang="en-GB">(car)</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1" lang="en-US"><span id="_idTextSpan253" class="EGS-abc-numbering CharOverride-10" style="position:absolute;top:2557.87px;left:0px;letter-spacing:6.37px;">b)</span><span id="_idTextSpan254" class="CharOverride-11" style="position:absolute;top:2523.85px;left:250.9px;"> </span><span id="_idTextSpan255" class="CharOverride-12" style="position:absolute;top:2523.85px;left:260.8px;"> </span><span id="_idTextSpan256" class="CharOverride-4" style="position:absolute;top:2523.85px;left:543.38px;letter-spacing:-0.5px;" lang="en-GB">Where </span><span id="_idTextSpan257" class="CharOverride-4" style="position:absolute;top:2523.85px;left:1512.07px;" lang="en-GB">is </span><span id="_idTextSpan258" class="CharOverride-4" style="position:absolute;top:2523.85px;left:1801.56px;" lang="en-GB">the </span><span id="_idTextSpan259" class="CharOverride-4" style="position:absolute;top:2523.85px;left:2302.25px;letter-spacing:-0.5px;" lang="en-GB">tiger?</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1" lang="en-US"><span id="_idTextSpan260" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:3323.85px;left:0px;"> </span><span id="_idTextSpan261" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:3323.85px;left:19.79px;letter-spacing:-58.87px;">____________________________________________________ </span><span id="_idTextSpan262" class="CharOverride-4" style="position:absolute;top:3323.85px;left:4966.06px;" lang="en-GB">. </span><span id="_idTextSpan263" class="CharOverride-4" style="position:absolute;top:3323.85px;left:5125.95px;letter-spacing:-1px;" lang="en-GB">(sofa)</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1" lang="en-US"><span id="_idTextSpan264" class="EGS-abc-numbering CharOverride-10" style="position:absolute;top:5117.87px;left:0px;letter-spacing:7.8px;">c)</span><span id="_idTextSpan265" class="CharOverride-11" style="position:absolute;top:5083.85px;left:230.61px;"> </span><span id="_idTextSpan266" class="CharOverride-12" style="position:absolute;top:5083.85px;left:240.51px;"> </span><span id="_idTextSpan267" class="CharOverride-4" style="position:absolute;top:5083.85px;left:523.1px;letter-spacing:-0.5px;" lang="en-GB">Where </span><span id="_idTextSpan268" class="CharOverride-4" style="position:absolute;top:5083.85px;left:1491.78px;" lang="en-GB">is </span><span id="_idTextSpan269" class="CharOverride-4" style="position:absolute;top:5083.85px;left:1781.27px;" lang="en-GB">the </span><span id="_idTextSpan270" class="CharOverride-4" style="position:absolute;top:5083.85px;left:2281.96px;letter-spacing:-1.28px;" lang="en-GB">monkey?</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1" lang="en-US"><span id="_idTextSpan271" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:5883.85px;left:0px;"> </span><span id="_idTextSpan272" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:5883.85px;left:19.79px;letter-spacing:-58.87px;">____________________________________________________ </span><span id="_idTextSpan273" class="CharOverride-4" style="position:absolute;top:5883.85px;left:4966.06px;" lang="en-GB">. </span><span id="_idTextSpan274" class="CharOverride-4" style="position:absolute;top:5883.85px;left:5125.95px;letter-spacing:-2px;" lang="en-GB">(tree)</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1" lang="en-US"><span id="_idTextSpan275" class="EGS-abc-numbering CharOverride-10" style="position:absolute;top:7677.87px;left:0px;letter-spacing:7.8px;">d)</span><span id="_idTextSpan276" class="CharOverride-11" style="position:absolute;top:7643.85px;left:251.15px;"> </span><span id="_idTextSpan277" class="CharOverride-12" style="position:absolute;top:7643.85px;left:261.05px;"> </span><span id="_idTextSpan278" class="CharOverride-4" style="position:absolute;top:7643.85px;left:543.63px;letter-spacing:-0.5px;" lang="en-GB">Where </span><span id="_idTextSpan279" class="CharOverride-4" style="position:absolute;top:7643.85px;left:1512.32px;letter-spacing:-1.12px;" lang="en-GB">are </span><span id="_idTextSpan280" class="CharOverride-4" style="position:absolute;top:7643.85px;left:2010.31px;" lang="en-GB">the </span><span id="_idTextSpan281" class="CharOverride-4" style="position:absolute;top:7643.85px;left:2511.01px;letter-spacing:-0.19px;" lang="en-GB">animals?</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1" lang="en-US"><span id="_idTextSpan282" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:8443.85px;left:0px;"> </span><span id="_idTextSpan283" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:8443.85px;left:19.79px;letter-spacing:-58.87px;">____________________________________________________ </span><span id="_idTextSpan284" class="CharOverride-4" style="position:absolute;top:8443.85px;left:4966.06px;" lang="en-GB">. </span><span id="_idTextSpan285" class="CharOverride-4" style="position:absolute;top:8443.85px;left:5125.95px;letter-spacing:0px;" lang="en-GB">(boat)</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1" lang="en-US"><span id="_idTextSpan286" class="EGS-abc-numbering CharOverride-10" style="position:absolute;top:10237.87px;left:0px;letter-spacing:5.2px;">e)</span><span id="_idTextSpan287" class="CharOverride-11" style="position:absolute;top:10203.85px;left:231.14px;"> </span><span id="_idTextSpan288" class="CharOverride-12" style="position:absolute;top:10203.85px;left:241.03px;"> </span><span id="_idTextSpan289" class="CharOverride-4" style="position:absolute;top:10203.85px;left:523.62px;letter-spacing:-0.5px;" lang="en-GB">Where </span><span id="_idTextSpan290" class="CharOverride-4" style="position:absolute;top:10203.85px;left:1492.31px;" lang="en-GB">is </span><span id="_idTextSpan291" class="CharOverride-4" style="position:absolute;top:10203.85px;left:1781.8px;" lang="en-GB">the </span><span id="_idTextSpan292" class="CharOverride-4" style="position:absolute;top:10203.85px;left:2282.49px;letter-spacing:-0.6px;" lang="en-GB">frog?</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1" lang="en-US"><span id="_idTextSpan293" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:11003.85px;left:0px;"> </span><span id="_idTextSpan294" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:11003.85px;left:19.79px;letter-spacing:-58.87px;">____________________________________________________ </span><span id="_idTextSpan295" class="CharOverride-4" style="position:absolute;top:11003.85px;left:4966.06px;" lang="en-GB">. </span><span id="_idTextSpan296" class="CharOverride-4" style="position:absolute;top:11003.85px;left:5125.95px;letter-spacing:-1.5px;" lang="en-GB">(umbrella)</span></p>
+				</div>
+			</div>
+			<div id="_idContainer062" class="Basic-Text-Frame">
+				<div style="width:1816.74px;height:182.69px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,4.66px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,4.66px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Rubriks-solved-ex ParaOverride-1" lang="en-US"><span id="_idTextSpan297" class="CharOverride-14" style="position:absolute;top:-4.7px;left:0px;letter-spacing:3.47px;">It </span><span id="_idTextSpan298" class="CharOverride-14" style="position:absolute;top:-4.7px;left:283.6px;letter-spacing:3.47px;">is </span><span id="_idTextSpan299" class="CharOverride-14" style="position:absolute;top:-4.7px;left:578.11px;letter-spacing:3.47px;">in </span><span id="_idTextSpan300" class="CharOverride-14" style="position:absolute;top:-4.7px;left:885.96px;letter-spacing:3.9px;">the </span><span id="_idTextSpan301" class="CharOverride-14" style="position:absolute;top:-4.7px;left:1360.74px;letter-spacing:3.9px;">car.</span></p>
+				</div>
+			</div>
+			<div id="_idContainer063">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_367536980_[Converted].png" alt="">
+			</div>
+			<div id="_idContainer064">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_161607788_[Converted].png" alt="">
+			</div>
+			<div id="_idContainer065">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/ON5YV61_[Converted].png" alt="">
+			</div>
+			<div id="_idContainer066">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_413982946_[Converted].png" alt="">
+			</div>
+						   <img xmlns="http://www.w3.org/1999/xhtml" src="../img/click-icon.png" class="vdo_icon" alt="" id="myBtn5">
+		</div>
+                    </div>
+                  </div>
+                  <!--Book Pages 1, 2 Start --> 
+                  
+                </div>
+                <nav> <a id="bb-nav-prev" href="javascript:void(0)" onClick="PageNavigation('prev')" class="bb-custom-icon bb-custom-icon-arrow-left">Previous</a> <a id="bb-nav-next" href="javascript:void(0)" onClick="PageNavigation('next')" class="bb-custom-icon bb-custom-icon-arrow-right">Next</a> </nav>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+  <div id="myModal1" class="modal" style="padding-top: 100px">
+    <div class="modal-content"> <span xmlns="http://www.w3.org/1999/xhtml"><img class="close" src="../img/close.png" alt=""></span>
+      <video width="100%" height="345" controls="" id="video1">
+        <source src="../videos/Chapter 12_In, On, Under.mp4" type="video/mp4">
+        Your browser does not support the video tag. </video>
+    </div>
+  </div>
+  <div id="myModal2" class="modal">
+    <div class="modal-content"> <span xmlns="http://www.w3.org/1999/xhtml"><img class="close" src="../img/close.png" alt=""></span>
+      <div class="modal-body">
+     <div id="_idContainer034" class="Basic-Text-Frame">
+				<div style="width:10074.77px;height:219px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,30px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,30px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Rubriks-questions ParaOverride-1"><span id="_idTextSpan047" class="CharOverride-8" style="position:absolute;top:-36.15px;left:0px;">1. </span><span id="_idTextSpan048" class="CharOverride-9" style="position:absolute;top:-36.15px;left:380.99px;letter-spacing:-0.12px;">Look </span><span id="_idTextSpan049" class="CharOverride-9" style="position:absolute;top:-36.15px;left:1130.08px;">at </span><span id="_idTextSpan050" class="CharOverride-9" style="position:absolute;top:-36.15px;left:1455.57px;">the </span><span id="_idTextSpan051" class="CharOverride-9" style="position:absolute;top:-36.15px;left:1962.26px;letter-spacing:-1.14px;">pictures. </span><span id="_idTextSpan052" class="CharOverride-9" style="position:absolute;top:-36.15px;left:3222.55px;letter-spacing:-2.5px;">Write </span><span id="_idTextSpan053" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:4047.84px;">in</span><span id="_idTextSpan054" class="CharOverride-9" style="position:absolute;top:-36.15px;left:4323.24px;">, </span><span id="_idTextSpan055" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:4480.44px;">on</span><span id="_idTextSpan056" class="CharOverride-9" style="position:absolute;top:-36.15px;left:4830.83px;">, </span><span id="_idTextSpan057" class="CharOverride-9" style="position:absolute;top:-36.15px;left:4988.03px;letter-spacing:0px;">or </span><span id="_idTextSpan058" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:5355.22px;">under</span><span id="_idTextSpan059" class="CharOverride-9" style="position:absolute;top:-36.15px;left:6178.41px;"> </span><span id="_idTextSpan060" class="CharOverride-9" style="position:absolute;top:-36.15px;left:6245.61px;letter-spacing:0px;">in </span><span id="_idTextSpan061" class="CharOverride-9" style="position:absolute;top:-36.15px;left:6588.2px;letter-spacing:0px;">the </span><span id="_idTextSpan062" class="CharOverride-9" style="position:absolute;top:-36.15px;left:7094.9px;letter-spacing:-1.54px;">blanks. </span></p>
+				</div>
+			</div>
+		  <div id="_idContainer036" class="Basic-Text-Frame">
+				<div style="width:10814.18px;height:3610.68px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,5.08px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,5.08px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Rubriks-body ParaOverride-1"><span id="_idTextSpan082" class="EGS-abc-numbering CharOverride-10" style="position:absolute;top:-2.13px;left:0px;letter-spacing:7.8px;">a)</span><span id="_idTextSpan083" class="CharOverride-11" style="position:absolute;top:-36.15px;left:236.07px;"> </span><span id="_idTextSpan084" class="CharOverride-12" style="position:absolute;top:-36.15px;left:245.97px;"> </span><span id="_idTextSpan085" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:-36.15px;left:537.55px;letter-spacing:-56px;" lang="en-GB">______________ </span><span id="_idTextSpan086" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1857.82px;" lang="en-GB"> </span><span id="_idTextSpan087" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:-36.15px;left:1927.72px;" lang="en-GB"> </span><span id="_idTextSpan088" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1967.3px;" lang="en-GB">the </span><span id="_idTextSpan089" class="CharOverride-4" style="position:absolute;top:-36.15px;left:2467.99px;letter-spacing:-2px;" lang="en-GB">box</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1"><span id="_idTextSpan090" class="EGS-abc-numbering CharOverride-10" style="position:absolute;top:3197.87px;left:0px;letter-spacing:7.8px;">c)</span><span id="_idTextSpan091" class="CharOverride-11" style="position:absolute;top:3163.85px;left:230.61px;"> </span><span id="_idTextSpan092" class="CharOverride-12" style="position:absolute;top:3163.85px;left:240.51px;"> </span><span id="_idTextSpan093" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:3163.85px;left:532.09px;letter-spacing:-56px;" lang="en-GB">______________ </span><span id="_idTextSpan094" class="CharOverride-4" style="position:absolute;top:3163.85px;left:1852.36px;" lang="en-GB"> </span><span id="_idTextSpan095" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:3163.85px;left:1922.26px;" lang="en-GB"> </span><span id="_idTextSpan096" class="CharOverride-4" style="position:absolute;top:3163.85px;left:1961.84px;" lang="en-GB">the </span><span id="_idTextSpan097" class="CharOverride-4" style="position:absolute;top:3163.85px;left:2462.54px;letter-spacing:-0.6px;" lang="en-GB">table</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1"><span id="_idTextSpan098" class="EGS-abc-numbering CharOverride-10" style="position:absolute;top:-2.13px;left:5457.09px;letter-spacing:6.37px;">b)</span><span id="_idTextSpan099" class="CharOverride-11" style="position:absolute;top:-36.15px;left:5707.99px;"> </span><span id="_idTextSpan100" class="CharOverride-12" style="position:absolute;top:-36.15px;left:5717.88px;"> </span><span id="_idTextSpan101" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:-36.15px;left:6009.47px;letter-spacing:-56px;" lang="en-GB">______________ </span><span id="_idTextSpan102" class="CharOverride-4" style="position:absolute;top:-36.15px;left:7329.74px;" lang="en-GB"> </span><span id="_idTextSpan103" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:-36.15px;left:7399.63px;" lang="en-GB"> </span><span id="_idTextSpan104" class="CharOverride-4" style="position:absolute;top:-36.15px;left:7439.22px;" lang="en-GB">the </span><span id="_idTextSpan105" class="CharOverride-4" style="position:absolute;top:-36.15px;left:7939.91px;letter-spacing:-0.66px;" lang="en-GB">bench</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1"><span id="_idTextSpan106" class="EGS-abc-numbering CharOverride-10" style="position:absolute;top:3197.87px;left:5457.09px;letter-spacing:7.8px;">d)</span><span id="_idTextSpan107" class="CharOverride-11" style="position:absolute;top:3163.85px;left:5708.24px;"> </span><span id="_idTextSpan108" class="CharOverride-12" style="position:absolute;top:3163.85px;left:5718.14px;"> </span><span id="_idTextSpan109" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:3163.85px;left:6009.72px;letter-spacing:-56px;" lang="en-GB">______________ </span><span id="_idTextSpan110" class="CharOverride-4" style="position:absolute;top:3163.85px;left:7329.99px;" lang="en-GB"> </span><span id="_idTextSpan111" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:3163.85px;left:7399.89px;" lang="en-GB"> </span><span id="_idTextSpan112" class="CharOverride-4" style="position:absolute;top:3163.85px;left:7439.47px;" lang="en-GB">the </span><span id="_idTextSpan113" class="CharOverride-4" style="position:absolute;top:3163.85px;left:7940.16px;letter-spacing:-1.12px;" lang="en-GB">umbrella</span></p>
+				</div>
+			</div>
+		  <div id="_idContainer040">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_122936878_[Converted].png" alt="">
+			</div>
+		  <div id="_idContainer041">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/2856_[Converted].png" alt="">
+			</div>
+		  <div id="_idContainer042">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_565114864_[Converted]2.png" alt="">
+			</div>
+		  <div id="_idContainer043">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_650898133_[Converted].png" alt="">
+			</div>
+      </div>
+       <input type="text" name="excb1" id="excb1" class="input1" maxlength="5" style="    top: 209px;
+    left: 70px;" onfocus="validationButton('valAns1')">
+        <input type="text" name="excb2" id="excb2" class="input1" maxlength="5" style="top: 209px;
+    left: 399px;" onfocus="validationButton('valAns1')">
+        <input type="text" name="excb3" id="excb3" class="input1" maxlength="5" style="top: 401px;
+    left: 70px;" onfocus="validationButton('valAns1')">
+        <input type="text" name="excb4" id="excb4" class="input1" maxlength="5" style="    top: 401px;
+    left: 399px;" onfocus="validationButton('valAns1')">
+ 
+      <div class="buttonBar">
+        <input type="button" onclick="Validate1()" id="valAns1" value="Validate" style="cursor: pointer; pointer-events: initial;" disabled>
+        <input type="button" onclick="ShowAnswer1()" value="Show Answers">
+        <img onClick="Refresh1()" src="../img/refresh.png" class="refresh"> </div>
+    </div>
+  </div>
+  <div id="myModal3" class="modal">
+    <div class="modal-content"> <span xmlns="http://www.w3.org/1999/xhtml"><img class="close" src="../img/close.png" alt=""></span>
+      <div class="modal-body">
+		  <div id="_idContainer033">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="data:image/png;base64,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" alt="">
+			</div>
+       <div id="_idContainer035" class="Basic-Text-Frame">
+				<div style="width:10074.77px;height:219px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,30px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,30px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Rubriks-questions ParaOverride-1"><span id="_idTextSpan063" class="CharOverride-8" style="position:absolute;top:-36.15px;left:0px;">2. </span><span id="_idTextSpan064" class="CharOverride-9" style="position:absolute;top:-36.15px;left:380.99px;letter-spacing:-1.02px;">Fill </span><span id="_idTextSpan065" class="CharOverride-9" style="position:absolute;top:-36.15px;left:894.88px;">in </span><span id="_idTextSpan066" class="CharOverride-9" style="position:absolute;top:-36.15px;left:1237.48px;">the </span><span id="_idTextSpan067" class="CharOverride-9" style="position:absolute;top:-36.15px;left:1744.17px;letter-spacing:-1.07px;">blanks </span><span id="_idTextSpan068" class="CharOverride-9" style="position:absolute;top:-36.15px;left:2718.86px;">with</span><span id="_idTextSpan069" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:3328.75px;"> </span><span id="_idTextSpan070" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:3395.95px;">in</span><span id="_idTextSpan071" class="CharOverride-9" style="position:absolute;top:-36.15px;left:3671.34px;">, </span><span id="_idTextSpan072" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:3828.54px;">on</span><span id="_idTextSpan073" class="CharOverride-9" style="position:absolute;top:-36.15px;left:4178.93px;">, </span><span id="_idTextSpan074" class="CharOverride-9" style="position:absolute;top:-36.15px;left:4336.13px;">or </span><span id="_idTextSpan075" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:4703.32px;letter-spacing:-5.82px;">under</span><span id="_idTextSpan076" class="CharOverride-9" style="position:absolute;top:-36.15px;left:5497.42px;">. </span><span id="_idTextSpan077" class="CharOverride-9" style="position:absolute;top:-36.15px;left:5650.72px;letter-spacing:0px;">The </span><span id="_idTextSpan078" class="CharOverride-9" style="position:absolute;top:-36.15px;left:6240.51px;letter-spacing:-0.73px;">pictures </span><span id="_idTextSpan079" class="CharOverride-9" style="position:absolute;top:-36.15px;left:7423.4px;letter-spacing:0px;">will </span><span id="_idTextSpan080" class="CharOverride-9" style="position:absolute;top:-36.15px;left:8001.49px;letter-spacing:-1.8px;">help </span><span id="_idTextSpan081" class="CharOverride-9" style="position:absolute;top:-36.15px;left:8668.69px;letter-spacing:-1.8px;">you. </span></p>
+				</div>
+			</div>
+		  <div id="_idContainer037">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="data:image/png;base64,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" alt="">
+			</div>
+		  <div id="_idContainer038" class="Basic-Text-Frame">
+				<div style="width:6640px;height:5657.45px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,5.08px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,5.08px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Rubriks-body-numbered ParaOverride-1" lang="en-GB"><span id="_idTextSpan114" class="CharOverride-4" style="position:absolute;top:-36.15px;left:572.25px;letter-spacing:-0.75px;">Jim </span><span id="_idTextSpan115" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1111.04px;">is </span><span id="_idTextSpan116" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1400.53px;letter-spacing:-0.67px;">sleeping </span><span id="_idTextSpan117" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:-36.15px;left:2591.51px;letter-spacing:-56px;">______________ </span><span id="_idTextSpan118" class="CharOverride-4" style="position:absolute;top:-36.15px;left:3911.77px;"> </span><span id="_idTextSpan119" class="CharOverride-12" style="position:absolute;top:-36.15px;left:3981.67px;" lang="en-US"> </span><span id="_idTextSpan120" class="CharOverride-4" style="position:absolute;top:-36.15px;left:4054.57px;">the </span><span id="_idTextSpan121" class="CharOverride-4" style="position:absolute;top:-36.15px;left:4555.26px;letter-spacing:-1.5px;">blanket. </span></p>
+					<p class="EGS-Rubriks-body-numbered ParaOverride-1" lang="en-GB"><span id="_idTextSpan122" class="CharOverride-4" style="position:absolute;top:1963.85px;left:587.08px;">The </span><span id="_idTextSpan123" class="CharOverride-4" style="position:absolute;top:1963.85px;left:1171.47px;text-rendering:optimizeLegibility;letter-spacing:-0.6px;">fish </span><span id="_idTextSpan124" class="CharOverride-4" style="position:absolute;top:1963.85px;left:1733.96px;">is </span><span id="_idTextSpan125" class="CharOverride-4" style="position:absolute;top:1963.85px;left:2023.45px;">swimming</span><span id="_idTextSpan126" class="CharOverride-4" style="position:absolute;top:1963.85px;left:3439.42px;"> </span><span id="_idTextSpan127" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:1963.85px;left:3509.32px;letter-spacing:-56px;">______________ </span><span id="_idTextSpan128" class="CharOverride-4" style="position:absolute;top:1963.85px;left:4829.58px;"> </span><span id="_idTextSpan129" class="CharOverride-12" style="position:absolute;top:1963.85px;left:4899.48px;" lang="en-US"> </span><span id="_idTextSpan130" class="CharOverride-4" style="position:absolute;top:1963.85px;left:4972.38px;">the </span><span id="_idTextSpan131" class="CharOverride-4" style="position:absolute;top:1963.85px;left:5473.07px;letter-spacing:-1px;">bowl. </span></p>
+					<p class="EGS-Rubriks-body-numbered ParaOverride-1" lang="en-GB"><span id="_idTextSpan132" class="CharOverride-4" style="position:absolute;top:3963.85px;left:566.79px;">The </span><span id="_idTextSpan133" class="CharOverride-4" style="position:absolute;top:3963.85px;left:1151.18px;letter-spacing:-1.8px;">lamp </span><span id="_idTextSpan134" class="CharOverride-4" style="position:absolute;top:3963.85px;left:1899.37px;">is </span><span id="_idTextSpan135" class="CharOverride-4" style="position:absolute;top:3963.85px;left:2188.86px;letter-spacing:-3px;">kept</span><span id="_idTextSpan136" class="CharOverride-4" style="position:absolute;top:3963.85px;left:2766.36px;"> </span><span id="_idTextSpan137" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:3963.85px;left:2836.26px;letter-spacing:-56px;">______________ </span><span id="_idTextSpan138" class="CharOverride-4" style="position:absolute;top:3963.85px;left:4156.52px;"> </span><span id="_idTextSpan139" class="CharOverride-12" style="position:absolute;top:3963.85px;left:4226.42px;" lang="en-US"> </span><span id="_idTextSpan140" class="CharOverride-4" style="position:absolute;top:3963.85px;left:4299.32px;">the </span><span id="_idTextSpan141" class="CharOverride-4" style="position:absolute;top:3963.85px;left:4800.01px;letter-spacing:-1.67px;">table. </span></p>
+				</div>
+			</div>
+		  <div id="_idContainer039">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_332358599_[Converted].png" alt="">
+			</div>
+		  <div style="position: absolute;top: 710px;">
+			  <div id="_idContainer047" class="Basic-Text-Frame">
+				<div style="width:10080px;height:4226.9px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,5.08px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,5.08px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Rubriks-body-numbered ParaOverride-1"><span id="_idTextSpan143" class="CharOverride-4" style="position:absolute;top:-36.15px;left:587.33px;">The </span><span id="_idTextSpan144" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1171.72px;letter-spacing:-0.79px;">clothes </span><span id="_idTextSpan145" class="CharOverride-4" style="position:absolute;top:-36.15px;left:2196.81px;letter-spacing:-1.12px;">are </span><span id="_idTextSpan146" class="CharOverride-4" style="position:absolute;top:-36.15px;left:2694.8px;letter-spacing:-0.21px;">hanging</span><span id="_idTextSpan147" class="CharOverride-4" style="position:absolute;top:-36.15px;left:3790.08px;"> </span><span id="_idTextSpan148" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:-36.15px;left:3859.98px;letter-spacing:-56px;">______________ </span><span id="_idTextSpan149" class="CharOverride-4" style="position:absolute;top:-36.15px;left:5180.25px;"> </span><span id="_idTextSpan150" class="CharOverride-12" style="position:absolute;top:-36.15px;left:5250.14px;" lang="en-US"> </span><span id="_idTextSpan151" class="CharOverride-4" style="position:absolute;top:-36.15px;left:5323.04px;letter-spacing:0px;">the </span><span id="_idTextSpan152" class="CharOverride-4" style="position:absolute;top:-36.15px;left:5823.73px;letter-spacing:-1.05px;">cupboard. </span></p>
+					<p class="EGS-Rubriks-body-numbered ParaOverride-1"><span id="_idTextSpan153" class="CharOverride-4" style="position:absolute;top:1963.85px;left:567.32px;">The </span><span id="_idTextSpan154" class="CharOverride-4" style="position:absolute;top:1963.85px;left:1151.71px;text-rendering:optimizeLegibility;">gifts </span><span id="_idTextSpan155" class="CharOverride-4" style="position:absolute;top:1963.85px;left:1789.79px;letter-spacing:-1.12px;">are </span><span id="_idTextSpan156" class="CharOverride-4" style="position:absolute;top:1963.85px;left:2287.78px;letter-spacing:-3px;">kept</span><span id="_idTextSpan157" class="CharOverride-4" style="position:absolute;top:1963.85px;left:2865.28px;"> </span><span id="_idTextSpan158" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:1963.85px;left:2935.18px;letter-spacing:-56px;">______________ </span><span id="_idTextSpan159" class="CharOverride-4" style="position:absolute;top:1963.85px;left:4255.45px;"> </span><span id="_idTextSpan160" class="CharOverride-12" style="position:absolute;top:1963.85px;left:4325.34px;" lang="en-US"> </span><span id="_idTextSpan161" class="CharOverride-4" style="position:absolute;top:1963.85px;left:4398.24px;">the </span><span id="_idTextSpan162" class="CharOverride-4" style="position:absolute;top:1963.85px;left:4898.93px;letter-spacing:-1.95px;">tree. </span></p>
+					<p class="EGS-Rubriks-body-numbered ParaOverride-1"><span id="_idTextSpan163" class="CharOverride-4" style="position:absolute;top:3963.85px;left:555.35px;">The </span><span id="_idTextSpan164" class="CharOverride-4" style="position:absolute;top:3963.85px;left:1139.74px;letter-spacing:-0.6px;">bird </span><span id="_idTextSpan165" class="CharOverride-4" style="position:absolute;top:3963.85px;left:1766.13px;">is </span><span id="_idTextSpan166" class="CharOverride-4" style="position:absolute;top:3963.85px;left:2055.62px;letter-spacing:0.39px;">sitting</span><span id="_idTextSpan167" class="CharOverride-4" style="position:absolute;top:3963.85px;left:2899.49px;"> </span><span id="_idTextSpan168" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:3963.85px;left:2969.39px;letter-spacing:-56px;">______________ </span><span id="_idTextSpan169" class="CharOverride-4" style="position:absolute;top:3963.85px;left:4289.66px;"> </span><span id="_idTextSpan170" class="CharOverride-12" style="position:absolute;top:3963.85px;left:4359.55px;" lang="en-US"> </span><span id="_idTextSpan171" class="CharOverride-4" style="position:absolute;top:3963.85px;left:4432.45px;">the </span><span id="_idTextSpan172" class="CharOverride-4" style="position:absolute;top:3963.85px;left:4933.14px;letter-spacing:-1.2px;">box. </span></p>
+				</div>
+			</div>
+			  <div id="_idContainer052">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_563835607_[Converted].png" alt="">
+			</div>
+			  <div id="_idContainer053">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="data:image/png;base64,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" alt="">
+			</div>
+			  <div id="_idContainer054">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_345042842_[Converted].png" alt="">
+			</div>
+		  </div>
+			  
+      </div>
+        <input type="text" name="excb1" id="excb5" class="input1" maxlength="5" style="    top: 119px;
+    left: 185px;" onfocus="validationButton('valAns2')">
+        <input type="text" name="excb2" id="excb6" class="input1" maxlength="5" style="top: 239px;
+    left: 240px;" onfocus="validationButton('valAns2')">
+        <input type="text" name="excb3" id="excb7" class="input1" maxlength="5" style="top:359px;
+    left: 200px;" onfocus="validationButton('valAns2')">
+        <input type="text" name="excb4" id="excb8" class="input1" maxlength="5" style="    top: 482px;
+    left: 260px;" onfocus="validationButton('valAns2')">
+        <input type="text" name="excb5" id="excb9" class="input1" maxlength="5" style="    top: 602px;
+    left: 204px;" onfocus="validationButton('valAns2')">
+        <input type="text" name="excb6" id="excb10" class="input1" maxlength="5" style="    top: 722px;
+    left: 207px;" onfocus="validationButton('valAns2')">
+
+      <div class="buttonBar">
+        <input type="button" onclick="Validate2()" id="valAns2" value="Validate" style="cursor: pointer; pointer-events: initial;" disabled>
+        <input type="button" onclick="ShowAnswer2()" value="Show Answers">
+        <img onClick="Refresh2()" src="../img/refresh.png" class="refresh"> </div>
+    </div>
+  </div>
+  <div id="myModal4" class="modal">
+    <div class="modal-content"> <span xmlns="http://www.w3.org/1999/xhtml"><img class="close" src="../img/close.png" alt=""></span>
+      <div class="modal-body">
+      <div id="_idContainer048" class="Basic-Text-Frame">
+				<div style="width:10080px;height:7419px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,5.08px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,5.08px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Rubriks-body ParaOverride-1"><span id="_idTextSpan173" class="CharOverride-4" style="position:absolute;top:-36.15px;left:0px;">The </span><span id="_idTextSpan174" class="CharOverride-4" style="position:absolute;top:-36.15px;left:584.39px;letter-spacing:-0.7px;">children </span><span id="_idTextSpan175" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1785.27px;letter-spacing:-1.12px;">are </span><span id="_idTextSpan176" class="CharOverride-4" style="position:absolute;top:-36.15px;left:2283.26px;">in </span><span id="_idTextSpan177" class="CharOverride-4" style="position:absolute;top:-36.15px;left:2624.35px;">the </span><span id="_idTextSpan178" class="CharOverride-4" style="position:absolute;top:-36.15px;left:3125.04px;letter-spacing:-0.8px;">park. </span><span id="_idTextSpan179" class="CharOverride-4" style="position:absolute;top:-36.15px;left:3898.73px;letter-spacing:-0.37px;">Dan </span><span id="_idTextSpan180" class="CharOverride-4" style="position:absolute;top:-36.15px;left:4514.62px;">is </span><span id="_idTextSpan181" class="CharOverride-4" style="position:absolute;top:-36.15px;left:4804.11px;letter-spacing:-0.75px;">reading </span><span id="_idTextSpan182" class="CharOverride-4" style="position:absolute;top:-36.15px;left:5897.29px;letter-spacing:0px;">a </span><span id="_idTextSpan183" class="CharOverride-4" style="position:absolute;top:-36.15px;left:6119.88px;letter-spacing:-0.5px;">book. </span><span id="_idTextSpan184" class="CharOverride-4" style="position:absolute;top:1763.85px;left:0px;letter-spacing:-2px;">He </span><span id="_idTextSpan185" class="CharOverride-4" style="position:absolute;top:1763.85px;left:453.59px;">is </span><span id="_idTextSpan186" class="CharOverride-4" style="position:absolute;top:1763.85px;left:743.08px;letter-spacing:0.34px;">sitting </span><span id="_idTextSpan187" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:1763.85px;left:1656.86px;letter-spacing:-57.78px;" lang="en-US">__________________________ </span><span id="_idTextSpan188" class="CharOverride-12" style="position:absolute;top:1763.85px;left:4139.89px;" lang="en-US"> </span><span id="_idTextSpan189" class="CharOverride-4" style="position:absolute;top:1763.85px;left:4212.78px;">a </span><span id="_idTextSpan190" class="CharOverride-4" style="position:absolute;top:1763.85px;left:4435.37px;letter-spacing:-1.95px;">tree. </span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1"><span id="_idTextSpan191" class="CharOverride-4" style="position:absolute;top:3563.85px;left:0px;">	</span><span id="_idTextSpan192" class="CharOverride-4" style="position:absolute;top:3563.85px;left:2880px;letter-spacing:-1.5px;">Sue </span><span id="_idTextSpan193" class="CharOverride-4" style="position:absolute;top:3563.85px;left:3425.39px;">is </span><span id="_idTextSpan194" class="CharOverride-4" style="position:absolute;top:3563.85px;left:3714.88px;letter-spacing:0.34px;">sitting </span><span id="_idTextSpan195" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:3563.85px;left:4628.66px;letter-spacing:-57.78px;" lang="en-US">__________________________ </span><span id="_idTextSpan196" class="CharOverride-12" style="position:absolute;top:3563.85px;left:7111.69px;" lang="en-US"> </span><span id="_idTextSpan197" class="CharOverride-4" style="position:absolute;top:3563.85px;left:7184.58px;letter-spacing:0px;">the </span><span id="_idTextSpan198" class="CharOverride-4" style="position:absolute;top:3563.85px;left:7685.27px;letter-spacing:0px;">swing. </span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1"><span id="_idTextSpan199" class="CharOverride-4" style="position:absolute;top:5363.85px;left:0px;">Pat </span><span id="_idTextSpan200" class="CharOverride-4" style="position:absolute;top:5363.85px;left:496.79px;letter-spacing:-0.37px;">and </span><span id="_idTextSpan201" class="CharOverride-4" style="position:absolute;top:5363.85px;left:1069.78px;">Kim </span><span id="_idTextSpan202" class="CharOverride-4" style="position:absolute;top:5363.85px;left:1699.46px;letter-spacing:-1.12px;">are </span><span id="_idTextSpan203" class="CharOverride-4" style="position:absolute;top:5363.85px;left:2197.45px;letter-spacing:-1.12px;">playing </span><span id="_idTextSpan204" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:5363.85px;left:3255.53px;letter-spacing:-57.78px;" lang="en-US">__________________________ </span><span id="_idTextSpan205" class="CharOverride-12" style="position:absolute;top:5363.85px;left:5738.56px;" lang="en-US"> </span><span id="_idTextSpan206" class="CharOverride-4" style="position:absolute;top:5363.85px;left:5811.46px;letter-spacing:0px;">the </span><span id="_idTextSpan207" class="CharOverride-4" style="position:absolute;top:5363.85px;left:6312.15px;letter-spacing:-0.83px;">sandpit. </span></p>
+				</div>
+			</div>
+		  <div id="_idContainer049" class="Basic-Text-Frame">
+				<div style="width:10074.77px;height:219px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,30px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,30px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Rubriks-questions ParaOverride-1" lang="en-US"><span id="_idTextSpan208" class="CharOverride-8" style="position:absolute;top:-36.15px;left:0px;">3. </span><span id="_idTextSpan209" class="CharOverride-9" style="position:absolute;top:-36.15px;left:380.99px;letter-spacing:-0.7px;">Complete </span><span id="_idTextSpan210" class="CharOverride-9" style="position:absolute;top:-36.15px;left:1751.38px;">this </span><span id="_idTextSpan211" class="CharOverride-9" style="position:absolute;top:-36.15px;left:2328.86px;letter-spacing:0.7px;">story </span><span id="_idTextSpan212" class="CharOverride-9" style="position:absolute;top:-36.15px;left:3092.65px;">with </span><span id="_idTextSpan213" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:3769.73px;">in</span><span id="_idTextSpan214" class="CharOverride-9" style="position:absolute;top:-36.15px;left:4045.13px;">, </span><span id="_idTextSpan215" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:4202.33px;">on</span><span id="_idTextSpan216" class="CharOverride-9" style="position:absolute;top:-36.15px;left:4552.72px;">, </span><span id="_idTextSpan217" class="CharOverride-9" style="position:absolute;top:-36.15px;left:4709.92px;">or </span><span id="_idTextSpan218" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:5077.11px;letter-spacing:-5.82px;">under</span><span id="_idTextSpan219" class="CharOverride-9" style="position:absolute;top:-36.15px;left:5871.2px;">. </span></p>
+				</div>
+			</div>
+		  <div id="_idContainer050">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_498461515_[Converted].png" alt="">
+			</div>
+		  <div id="_idContainer051">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_251127718_[Converted]_2.png" alt="">
+			</div>
+		  <div id="_idContainer055">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_164077706_[Converted].png" alt="">
+			</div>
+      </div>
+		<div style="    position: absolute;left: 10px;top: -6px;">
+        <input type="text" name="input4_1" id="input4_1" class="input1" style="top: 207px;  left: 117px;" maxlength="5" onfocus="validationButton('valAns3')">
+        <input type="text" name="input4_2" id="input4_2" class="input1" style=" top: 315px; left: 295px;" maxlength="5" onfocus="validationButton('valAns3')">
+        <input type="text" name="input4_3" id="input4_3" class="input1" style="top: 423px; left: 211px;" maxlength="5" onfocus="validationButton('valAns3')">
+	  </div>
+      <div class="buttonBar">
+        <input onclick="Validate3()" type="button" value="Validate" id="valAns3" disabled="">
+        <input onclick="ShowAnswer3()" type="button" value="Show Answers">
+        <img onclick="Refresh3()" src="../img/refresh.png" class="refresh"> </div>
+    </div>
+  </div>
+  <div id="myModal5" class="modal">
+    <div class="modal-content"> <span xmlns="http://www.w3.org/1999/xhtml"><img class="close" src="../img/close.png" alt=""></span>
+      <div class="modal-body">
+     <div id="_idContainer059">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_287814320_[Converted].png" alt="">
+			</div>
+			<div id="_idContainer060" class="Basic-Text-Frame">
+				<div style="width:10074.77px;height:619px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,30px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,30px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Rubriks-questions ParaOverride-1" lang="en-US"><span id="_idTextSpan221" class="CharOverride-8" style="position:absolute;top:-36.15px;left:0px;">4. </span><span id="_idTextSpan222" class="CharOverride-9" style="position:absolute;top:-36.15px;left:380.99px;letter-spacing:-2.5px;">Write </span><span id="_idTextSpan223" class="CharOverride-9" style="position:absolute;top:-36.15px;left:1206.28px;letter-spacing:-1.8px;">where </span><span id="_idTextSpan224" class="CharOverride-9" style="position:absolute;top:-36.15px;left:2120.08px;">the </span><span id="_idTextSpan225" class="CharOverride-9" style="position:absolute;top:-36.15px;left:2626.77px;letter-spacing:-0.26px;">animals </span><span id="_idTextSpan226" class="CharOverride-9" style="position:absolute;top:-36.15px;left:3776.66px;letter-spacing:-2.16px;">are. </span><span id="_idTextSpan227" class="CharOverride-9" style="position:absolute;top:-36.15px;left:4366.45px;letter-spacing:-3px;">Use </span><span id="_idTextSpan228" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:4928.05px;letter-spacing:0px;">in</span><span id="_idTextSpan229" class="CharOverride-9" style="position:absolute;top:-36.15px;left:5203.44px;">, </span><span id="_idTextSpan230" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:5360.64px;letter-spacing:0px;">on</span><span id="_idTextSpan231" class="CharOverride-9" style="position:absolute;top:-36.15px;left:5711.03px;">, </span><span id="_idTextSpan232" class="CharOverride-9" style="position:absolute;top:-36.15px;left:5868.23px;letter-spacing:0px;">or </span><span id="_idTextSpan233" class="EGS-Rubriks-highlight CharOverride-5" style="position:absolute;top:-36.15px;left:6235.42px;letter-spacing:-5.82px;">under</span><span id="_idTextSpan234" class="CharOverride-9" style="position:absolute;top:-36.15px;left:7029.52px;">. </span><span id="_idTextSpan235" class="CharOverride-9" style="position:absolute;top:-36.15px;left:7186.71px;letter-spacing:0px;">One </span><span id="_idTextSpan236" class="CharOverride-9" style="position:absolute;top:-36.15px;left:7802.91px;letter-spacing:-0.3px;">has </span><span id="_idTextSpan237" class="CharOverride-9" style="position:absolute;top:-36.15px;left:8340.8px;letter-spacing:0.24px;">been </span><span id="_idTextSpan238" class="CharOverride-9" style="position:absolute;top:363.85px;left:0px;"> </span><span id="_idTextSpan239" class="CharOverride-9" style="position:absolute;top:363.85px;left:336px;">done </span><span id="_idTextSpan240" class="CharOverride-9" style="position:absolute;top:363.85px;left:1082.09px;letter-spacing:-0.97px;">for </span><span id="_idTextSpan241" class="CharOverride-9" style="position:absolute;top:363.85px;left:1552.78px;letter-spacing:-1.8px;">you. </span></p>
+				</div>
+			</div>
+			<div id="_idContainer061" class="Basic-Text-Frame">
+				<div style="width:6876px;height:12754.04px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,5.08px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,5.08px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Rubriks-body ParaOverride-1" lang="en-US"><span id="_idTextSpan242" class="EGS-abc-numbering CharOverride-10" style="position:absolute;top:-2.13px;left:0px;letter-spacing:7.8px;">a)</span><span id="_idTextSpan243" class="CharOverride-11" style="position:absolute;top:-36.15px;left:236.07px;"> </span><span id="_idTextSpan244" class="CharOverride-12" style="position:absolute;top:-36.15px;left:245.97px;"> </span><span id="_idTextSpan245" class="CharOverride-4" style="position:absolute;top:-36.15px;left:528.55px;letter-spacing:-0.5px;" lang="en-GB">Where </span><span id="_idTextSpan246" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1497.24px;" lang="en-GB">is </span><span id="_idTextSpan247" class="CharOverride-4" style="position:absolute;top:-36.15px;left:1786.73px;" lang="en-GB">the </span><span id="_idTextSpan248" class="CharOverride-4" style="position:absolute;top:-36.15px;left:2287.42px;letter-spacing:-0.97px;" lang="en-GB">giraffe?</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1" lang="en-US"><span id="_idTextSpan249" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:763.85px;left:0px;"> </span><span id="_idTextSpan250" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:763.85px;left:19.79px;letter-spacing:-58.87px;">____________________________________________________ </span><span id="_idTextSpan251" class="CharOverride-4" style="position:absolute;top:763.85px;left:4966.06px;" lang="en-GB"> </span><span id="_idTextSpan252" class="CharOverride-4" style="position:absolute;top:763.85px;left:5035.95px;letter-spacing:-3.36px;" lang="en-GB">(car)</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1" lang="en-US"><span id="_idTextSpan253" class="EGS-abc-numbering CharOverride-10" style="position:absolute;top:2557.87px;left:0px;letter-spacing:6.37px;">b)</span><span id="_idTextSpan254" class="CharOverride-11" style="position:absolute;top:2523.85px;left:250.9px;"> </span><span id="_idTextSpan255" class="CharOverride-12" style="position:absolute;top:2523.85px;left:260.8px;"> </span><span id="_idTextSpan256" class="CharOverride-4" style="position:absolute;top:2523.85px;left:543.38px;letter-spacing:-0.5px;" lang="en-GB">Where </span><span id="_idTextSpan257" class="CharOverride-4" style="position:absolute;top:2523.85px;left:1512.07px;" lang="en-GB">is </span><span id="_idTextSpan258" class="CharOverride-4" style="position:absolute;top:2523.85px;left:1801.56px;" lang="en-GB">the </span><span id="_idTextSpan259" class="CharOverride-4" style="position:absolute;top:2523.85px;left:2302.25px;letter-spacing:-0.5px;" lang="en-GB">tiger?</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1" lang="en-US"><span id="_idTextSpan260" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:3323.85px;left:0px;"> </span><span id="_idTextSpan261" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:3323.85px;left:19.79px;letter-spacing:-58.87px;">____________________________________________________ </span><span id="_idTextSpan262" class="CharOverride-4" style="position:absolute;top:3323.85px;left:4966.06px;" lang="en-GB">. </span><span id="_idTextSpan263" class="CharOverride-4" style="position:absolute;top:3323.85px;left:5125.95px;letter-spacing:-1px;" lang="en-GB">(sofa)</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1" lang="en-US"><span id="_idTextSpan264" class="EGS-abc-numbering CharOverride-10" style="position:absolute;top:5117.87px;left:0px;letter-spacing:7.8px;">c)</span><span id="_idTextSpan265" class="CharOverride-11" style="position:absolute;top:5083.85px;left:230.61px;"> </span><span id="_idTextSpan266" class="CharOverride-12" style="position:absolute;top:5083.85px;left:240.51px;"> </span><span id="_idTextSpan267" class="CharOverride-4" style="position:absolute;top:5083.85px;left:523.1px;letter-spacing:-0.5px;" lang="en-GB">Where </span><span id="_idTextSpan268" class="CharOverride-4" style="position:absolute;top:5083.85px;left:1491.78px;" lang="en-GB">is </span><span id="_idTextSpan269" class="CharOverride-4" style="position:absolute;top:5083.85px;left:1781.27px;" lang="en-GB">the </span><span id="_idTextSpan270" class="CharOverride-4" style="position:absolute;top:5083.85px;left:2281.96px;letter-spacing:-1.28px;" lang="en-GB">monkey?</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1" lang="en-US"><span id="_idTextSpan271" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:5883.85px;left:0px;"> </span><span id="_idTextSpan272" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:5883.85px;left:19.79px;letter-spacing:-58.87px;">____________________________________________________ </span><span id="_idTextSpan273" class="CharOverride-4" style="position:absolute;top:5883.85px;left:4966.06px;" lang="en-GB">. </span><span id="_idTextSpan274" class="CharOverride-4" style="position:absolute;top:5883.85px;left:5125.95px;letter-spacing:-2px;" lang="en-GB">(tree)</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1" lang="en-US"><span id="_idTextSpan275" class="EGS-abc-numbering CharOverride-10" style="position:absolute;top:7677.87px;left:0px;letter-spacing:7.8px;">d)</span><span id="_idTextSpan276" class="CharOverride-11" style="position:absolute;top:7643.85px;left:251.15px;"> </span><span id="_idTextSpan277" class="CharOverride-12" style="position:absolute;top:7643.85px;left:261.05px;"> </span><span id="_idTextSpan278" class="CharOverride-4" style="position:absolute;top:7643.85px;left:543.63px;letter-spacing:-0.5px;" lang="en-GB">Where </span><span id="_idTextSpan279" class="CharOverride-4" style="position:absolute;top:7643.85px;left:1512.32px;letter-spacing:-1.12px;" lang="en-GB">are </span><span id="_idTextSpan280" class="CharOverride-4" style="position:absolute;top:7643.85px;left:2010.31px;" lang="en-GB">the </span><span id="_idTextSpan281" class="CharOverride-4" style="position:absolute;top:7643.85px;left:2511.01px;letter-spacing:-0.19px;" lang="en-GB">animals?</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1" lang="en-US"><span id="_idTextSpan282" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:8443.85px;left:0px;"> </span><span id="_idTextSpan283" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:8443.85px;left:19.79px;letter-spacing:-58.87px;">____________________________________________________ </span><span id="_idTextSpan284" class="CharOverride-4" style="position:absolute;top:8443.85px;left:4966.06px;" lang="en-GB">. </span><span id="_idTextSpan285" class="CharOverride-4" style="position:absolute;top:8443.85px;left:5125.95px;letter-spacing:0px;" lang="en-GB">(boat)</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1" lang="en-US"><span id="_idTextSpan286" class="EGS-abc-numbering CharOverride-10" style="position:absolute;top:10237.87px;left:0px;letter-spacing:5.2px;">e)</span><span id="_idTextSpan287" class="CharOverride-11" style="position:absolute;top:10203.85px;left:231.14px;"> </span><span id="_idTextSpan288" class="CharOverride-12" style="position:absolute;top:10203.85px;left:241.03px;"> </span><span id="_idTextSpan289" class="CharOverride-4" style="position:absolute;top:10203.85px;left:523.62px;letter-spacing:-0.5px;" lang="en-GB">Where </span><span id="_idTextSpan290" class="CharOverride-4" style="position:absolute;top:10203.85px;left:1492.31px;" lang="en-GB">is </span><span id="_idTextSpan291" class="CharOverride-4" style="position:absolute;top:10203.85px;left:1781.8px;" lang="en-GB">the </span><span id="_idTextSpan292" class="CharOverride-4" style="position:absolute;top:10203.85px;left:2282.49px;letter-spacing:-0.6px;" lang="en-GB">frog?</span></p>
+					<p class="EGS-Rubriks-body ParaOverride-1" lang="en-US"><span id="_idTextSpan293" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:11003.85px;left:0px;"> </span><span id="_idTextSpan294" class="EGS-blank-80k CharOverride-13" style="position:absolute;top:11003.85px;left:19.79px;letter-spacing:-58.87px;">____________________________________________________ </span><span id="_idTextSpan295" class="CharOverride-4" style="position:absolute;top:11003.85px;left:4966.06px;" lang="en-GB">. </span><span id="_idTextSpan296" class="CharOverride-4" style="position:absolute;top:11003.85px;left:5125.95px;letter-spacing:-1.5px;" lang="en-GB">(umbrella)</span></p>
+				</div>
+			</div>
+			<div id="_idContainer062" class="Basic-Text-Frame">
+				<div style="width:1816.74px;height:182.69px;position:absolute;top:0px;left:0px;-webkit-transform-origin: 0% 0%; -webkit-transform: translate(0px,4.66px) rotate(0deg) scale(0.05);transform-origin: 0% 0%; transform: translate(0px,4.66px) rotate(0deg) scale(0.05);">
+					<p class="EGS-Rubriks-solved-ex ParaOverride-1" lang="en-US"><span id="_idTextSpan297" class="CharOverride-14" style="position:absolute;top:-4.7px;left:0px;letter-spacing:3.47px;">It </span><span id="_idTextSpan298" class="CharOverride-14" style="position:absolute;top:-4.7px;left:283.6px;letter-spacing:3.47px;">is </span><span id="_idTextSpan299" class="CharOverride-14" style="position:absolute;top:-4.7px;left:578.11px;letter-spacing:3.47px;">in </span><span id="_idTextSpan300" class="CharOverride-14" style="position:absolute;top:-4.7px;left:885.96px;letter-spacing:3.9px;">the </span><span id="_idTextSpan301" class="CharOverride-14" style="position:absolute;top:-4.7px;left:1360.74px;letter-spacing:3.9px;">car.</span></p>
+				</div>
+			</div>
+			<div id="_idContainer063">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_367536980_[Converted].png" alt="">
+			</div>
+			<div id="_idContainer064">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_161607788_[Converted].png" alt="">
+			</div>
+			<div id="_idContainer065">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/ON5YV61_[Converted].png" alt="">
+			</div>
+			<div id="_idContainer066">
+				<img class="_idGenObjectAttribute-1 _idGenObjectAttribute-2" src="13.Chapter_12-web-resources/image/shutterstock_413982946_[Converted].png" alt="">
+			</div>
+      </div>
+        <input type="text" id="ing1" name="ing1" class="input1" style="top: 326px;left: 69px;" onfocus="validationButton('valAns4')">
+        <input type="text" id="ing2" name="ing2" class="input1" style="    top: 479px;  left: 69px;" onfocus="validationButton('valAns4')">
+        <input type="text" id="ing3" name="ing3" class="input1" style="    top: 633px;left: 69px;" onfocus="validationButton('valAns4')">
+        <input type="text" id="ing4" name="ing4" class="input1" style="    top: 787px; left: 69px;" onfocus="validationButton('valAns4')">
+      <div class="buttonBar">
+		          <input onclick="Validate4()" type="button" value="Validate" id="valAns4" disabled="">
+        <input onclick="ShowAnswer4()" type="button" value="Show Answers">
+        <img onclick="Refresh4()" src="../img/refresh.png" class="refresh"> </div>
+    </div>
+    _idContainer121 </div>
+  
+  
+  
+  
+  <div id="browsermodel" class="modal">
+    <div class="modal-content" style="width:685px">
+      <div class="modal-body"> <img src="../img/opps browser check.jpg" style=" float:left;  width: 30%; margin-top: 19px;" /> <img src="../img/compatible.jpg" style="  margin-top: 35px;    margin-left: 35px;" /> <a href="https://www.google.co.in/chrome/" target="_blank" style="    margin-left: 40px;"><img src="../img/download.png" /></a> </div>
+    </div>
+  </div>
+  <div id="Expiredmodel" class="modal" style="background-color: hsla(0, 0%, 0%, 0.92);">
+    <div class="modal-content">
+      <div class="modal-body"> <img src="../img/oopsproductvalidity.png" style="width: 100%;" /> </div>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+<script type="text/javascript" src="../js/jquery.fullscreen.min.js"></script> 
+<script src="../js/common.js"></script> 
+<script src="../js/standard.js"></script> 
+<!--[if lte IE 8]><script src="js/standard.ie.js"></script><![endif]--> 
+<script src="../js/jquery.tip.js"></script> 
+<script src="../js/jquery.contextMenu.js"></script> 
+<!-- Custom styles lib --> 
+<script type='text/javascript' src="../js/modernizr.custom.js"></script> 
+<script src="../js/jquery.modal.js"></script> 
+<!-- Charts library --> 
+<script type="text/javascript" src="../js/bxslider.js"></script><!-- BX Slider --> 
+<script type='text/javascript' src="../js/jquerypp.custom.js"></script> <!-- Bookblock Custom js --> 
+<script type='text/javascript' src="../js/bookblock.js"></script> <!-- Book Block js --> 
+<script type="text/javascript" src="../js/custom.js"></script><!-- Custom js --> 
+<script src="../js/ShellFunctions.js" type="text/javascript"></script>
+<div id="modal" style="display:none"></div>
+<script>
+	
+var modal = document.getElementById('myModal1');
+var btn1 = document.getElementById("myBtn1");
+var img = document.getElementsByClassName("close")[0];
+btn1.onclick = function() {
+    modal.style.display = "block";  
+   $('#video1').attr('autoplay', true);
+    $('#video1').load();
+
+}
+img.onclick = function() {
+    modal.style.display = "none"; 
+	document.getElementById("video1").pause();
+	
+}
+window.onclick = function(event) {
+    if (event.target == modal) {
+        modal.style.display = "none";
+		
+    }
+}
+
+//endpop
+
+var modal1 = document.getElementById('myModal2');
+var btn2 = document.getElementById("myBtn2");
+var img = document.getElementsByClassName("close")[1];
+btn2.onclick = function() {
+    modal1.style.display = "block";  
+	
+
+}
+img.onclick = function() {
+    modal1.style.display = "none";
+    Refresh1();
+	
+}
+window.onclick = function(event) {
+    if (event.target == modal1) {
+        modal1.style.display = "none";
+		
+    }
+}
+
+//endpop
+var modal3 = document.getElementById('myModal3');
+var btn3 = document.getElementById("myBtn3");
+var img = document.getElementsByClassName("close")[2];
+btn3.onclick = function() {
+    modal3.style.display = "block";  
+}
+img.onclick = function() {
+    modal3.style.display = "none";
+    Refresh2();
+}
+window.onclick = function(event) {
+    if (event.target == modal3) {
+        modal3.style.display = "none";	
+    }}
+
+//endpop
+var modal4 = document.getElementById('myModal4');
+var btn4 = document.getElementById("myBtn4");
+var img = document.getElementsByClassName("close")[3];
+btn4.onclick = function() {
+    modal4.style.display = "block";  
+}
+img.onclick = function() {
+    modal4.style.display = "none";
+    Refresh3();
+}
+window.onclick = function(event) {
+    if (event.target == modal4) {
+        modal4.style.display = "none";	
+    }}
+
+//endpop
+var modal5 = document.getElementById('myModal5');
+var btn5 = document.getElementById("myBtn5");
+var img = document.getElementsByClassName("close")[4];
+btn5.onclick = function() {
+    modal5.style.display = "block";  
+}
+img.onclick = function() {
+    modal5.style.display = "none";
+    Refresh4();
+}
+window.onclick = function(event) {
+    if (event.target == modal5) {
+        modal5.style.display = "none";	
+    }}
+
+//endpop
+var modal6 = document.getElementById('myModal6');
+var btn6 = document.getElementById("myBtn6");
+var img = document.getElementsByClassName("close")[5];
+btn6.onclick = function() {
+    modal6.style.display = "block";  
+}
+img.onclick = function() {
+    modal6.style.display = "none";  	
+}
+window.onclick = function(event) {
+    if (event.target == modal6) {
+        modal6.style.display = "none";	
+    }}
+
+//endpop
+var modal7 = document.getElementById('myModal7');
+var btn7 = document.getElementById("myBtn7");
+var img = document.getElementsByClassName("close")[6];
+btn7.onclick = function() {
+    modal7.style.display = "block";  
+}
+img.onclick = function() {
+    modal7.style.display = "none";  	
+}
+window.onclick = function(event) {
+    if (event.target == modal7) {
+        modal7.style.display = "none";	
+    }}
+//endpop
+var modal8 = document.getElementById('myModal8');
+var btn8 = document.getElementById("myBtn8");
+var img = document.getElementsByClassName("close")[7];
+btn8.onclick = function() {
+    modal8.style.display = "block";  
+}
+img.onclick = function() {
+    modal8.style.display = "none";  	
+}
+window.onclick = function(event) {
+    if (event.target == modal8) {
+        modal8.style.display = "none";	
+    }}
+//endpop
+var modal9 = document.getElementById('myModal9');
+var btn9 = document.getElementById("myBtn9");
+var img = document.getElementsByClassName("close")[8];
+btn9.onclick = function() {
+    modal9.style.display = "block";  
+}
+img.onclick = function() {
+    modal9.style.display = "none";  	
+}
+window.onclick = function(event) {
+    if (event.target == modal9) {
+        modal9.style.display = "none";	
+    }}
+</script>
+</body>
+</html>
